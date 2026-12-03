@@ -114,6 +114,12 @@ Start with the section that matches what you see. Most problems come down to som
 ??? question "I didn't get the verification or sign-in code"
     Check spam and wait a minute. Codes expire — request a new one. Disposable email addresses can't be used.
 
+??? question "It says 'Too many attempts. Please try again in …'"
+    Sign-in, sign-up, code and password-reset requests are rate limited to protect your account. Wait for the time shown, then try again. Use the newest code you already received — requesting more doesn't speed things up.
+
+??? question "Changing my email asks for a code from my old address"
+    That's on purpose: a change needs a code from your current email and one from the new email. If you can no longer open the old inbox, [contact support](../account/support.md). [Change your login email](../account/profile.md#change-your-login-email)
+
 ??? question "A page I need isn't in my sidebar"
     Your role doesn't include its permission. Ask an admin to update your role in **Team & Workspace**. [Permissions](permissions-reference.md)
 
