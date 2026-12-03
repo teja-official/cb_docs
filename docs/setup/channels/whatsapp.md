@@ -79,7 +79,7 @@ WhatsApp only lets businesses send free-form messages within **24 hours of the l
 
 | Template | When it's used | Required? |
 |---|---|---|
-| **Greeting template** (WhatsApp Template ID) | First message to new leads (e.g. from Meta or Google Ads) | Yes, to use WhatsApp as a campaign's **primary follow-up channel** |
+| **Greeting template** (WhatsApp Template ID) | First message to new leads (e.g. from Meta or Google Ads) | Yes, to use WhatsApp as a campaign's **first-message channel** |
 | **Follow-up template** | Automatic follow-ups to leads who didn't reply to the greeting | Yes, if those follow-ups should go out on WhatsApp — or tick **Reuse this greeting template for follow-ups** |
 
 Full instructions — creating the template in WhatsApp Manager, **Fetch from Meta**, filling variables, languages — are in [Message templates](message-templates.md#whatsapp-templates).
@@ -94,7 +94,7 @@ Full instructions — creating the template in WhatsApp Manager, **Fetch from Me
     - Only text messages and button taps are handled today; images, voice notes and reactions are ignored.
 
 ??? question "New leads don't get a WhatsApp greeting"
-    The channel needs a saved, **Approved** greeting template, and the campaign's primary follow-up channel must be this WhatsApp channel. Check **Lead Sources → (connection) → Message status** for failed messages and the reason.
+    The channel needs a saved, **Approved** greeting template, and the campaign's first-message channel must be this WhatsApp channel. Check **Lead Sources → (connection) → Message status** for failed messages and the reason.
 
 ??? question "The access token stopped working"
     You probably used the 24-hour token from API Setup. Generate a System User token (see [Meta app for WhatsApp](../../third-party/meta-whatsapp-cloud-api.md#3-create-a-permanent-access-token)) and paste it in **Edit Channel**.

@@ -48,7 +48,7 @@ flowchart LR
 
 ## When a lead submits another form
 
-A person is **one lead per workspace**, matched by email or phone. However many forms they fill in, on Meta, Google Ads, a sheet or an upload, you see one lead, with every submission kept under their **Products**. Leads in another workspace are never matched: the same person in two workspaces is two separate leads, each with its own conversations and statuses.
+A person is **one lead per workspace**, matched by email or phone. However many forms they fill in, on Meta or Google Ads, you see one lead, with every submission kept under their **Products**. Leads in another workspace are never matched: the same person in two workspaces is two separate leads, each with its own conversations and statuses.
 
 What happens depends on the product the form is for:
 
@@ -81,7 +81,7 @@ On every reply, the AI says whether this message shows the lead is **qualified**
 
 - **Buying intent** (*ready to buy*) always means Qualified.
 - **"Not interested" is ignored** when the same message shows buying intent, or when the lead asks to be contacted later.
-- **Stop if not interested** (per campaign, in [step 2](../nurture-campaigns/ai-and-channels.md#when-a-lead-says-no)):
+- **Stop if not interested** (per campaign, in [step 2](../nurture-campaigns/channels-and-follow-ups.md#when-a-lead-says-no)):
     - **On** (default): when the lead declines, the AI says a short goodbye, every pending follow-up is cancelled and the conversation closes as *Lead not interested*.
     - **Off**: the lead is still marked Not interested, but the AI makes one gentle attempt to address their reason, and follow-ups already scheduled still go out.
 - **"Stop messaging me"** (*"stop"*, *"unsubscribe"*) always stops everything, whatever the setting.
@@ -91,7 +91,7 @@ On every reply, the AI says whether this message shows the lead is **qualified**
 A lead who replied and then went quiet gets **one final message** before being marked Lost:
 
 1. The conversation goes quiet. After the workspace's [auto-close time](../workspace/workspace-settings.md#conversations) it is kept open instead of closing.
-2. After the campaign's **final message** delay (default **48 hours**, set in [step 2](../nurture-campaigns/ai-and-channels.md#final-message-before-marking-a-lead-lost)), the AI writes one short message. It picks up where the conversation left off and says you'll close this out for now.
+2. After the campaign's **final message** delay (default **48 hours**, set in [step 2](../nurture-campaigns/channels-and-follow-ups.md#last-message-before-marking-a-lead-lost)), the AI writes one short message. It picks up where the conversation left off and says you'll close this out for now.
 3. A reply keeps the conversation going. No reply within the campaign's *Close as "No response"* time (default 48 hours) closes it and marks the lead **Lost**.
 
 Final messages go out on **Email, SMS and WhatsApp**. WhatsApp uses the follow-up template. On other channels the lead is marked Lost after the same total wait, without a final message. With the final message turned off (0 hours), the lead is marked Lost once the conversation closes for inactivity. Agents and admins aren't notified about any of this. It's recorded in the lead's status history.

@@ -27,6 +27,9 @@ Deep link ID
 Final message
 :   One last message to a lead who replied and then went quiet, sent before they are marked **Lost**. [Lead statuses](../engage/lead-statuses.md#before-a-lead-is-marked-lost)
 
+First-message channel
+:   The channel a campaign uses to send the first message to new leads. Must be WhatsApp (with template), Email or SMS.
+
 Grace period
 :   The 2 days after a plan ends during which the app still works.
 
@@ -37,13 +40,13 @@ Handoff
 :   Passing a conversation from the AI to a human agent. [Handoffs](../engage/handoffs.md)
 
 Knowledge base (KB)
-:   The facts a campaign's AI may use: knowledge blocks, Q&A pairs and instructions. Must be processed (**Process KB**) before use. [Knowledge base](../nurture-campaigns/knowledge-base.md)
+:   The facts a campaign's AI may use: knowledge blocks (including FAQs) and AI instructions. Must be processed (**Process KB**) before use. [Knowledge base](../nurture-campaigns/knowledge-base.md)
 
 Lead
 :   A prospect, captured from a lead source or an inbound message. One person is one lead per workspace (matched by email or phone), however many forms they submit. [One person, several products](../engage/leads.md#one-person-several-products)
 
 Lead source (integration)
-:   A connection that brings leads in: Meta Ads, Google Ads, Google Sheets, spreadsheet upload. [Lead sources](../setup/lead-sources/index.md)
+:   A connection that brings leads in: Meta Ads or Google Ads. [Lead sources](../setup/lead-sources/index.md)
 
 Lead status
 :   Where a lead is in the funnel for one product: New, Contacted, Engaged, Qualified, Converted, Not interested or Lost. A lead on several products has a status for each. Most changes are automatic; only a person marks Converted. [Lead statuses](../engage/lead-statuses.md)
@@ -59,9 +62,6 @@ Nurture campaign (nurture)
 
 Pipeline
 :   The page listing Qualified leads waiting for someone to mark them Converted or Lost, with conversion metrics. [Lead statuses](../engage/lead-statuses.md#pipeline-page)
-
-Primary follow-up channel
-:   The channel a campaign uses to send the first message to new leads. Must be WhatsApp (with template), Email or SMS.
 
 Quiet hours
 :   The nightly window (default 9 PM–8 AM, lead's local time) when automatic follow-ups aren't sent. [Workspace settings](../workspace/workspace-settings.md#quiet-hours)

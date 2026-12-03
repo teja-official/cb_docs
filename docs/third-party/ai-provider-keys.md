@@ -62,7 +62,7 @@
 ## Choosing a model
 
 - **Start with a fast, inexpensive model** from a major provider — conversations are short, and speed matters on chat apps.
-- Use **Test Chat** in the [knowledge base step](../nurture-campaigns/knowledge-base.md#test-chat) to compare answers before going live.
+- Use **Test Chat** in the [Knowledge step](../nurture-campaigns/knowledge-base.md#test-chat) to compare answers before going live.
 - Watch **Tokens (I/O)** on the AI model card and your provider's usage page.
 
 ## Protect your key

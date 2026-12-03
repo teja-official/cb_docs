@@ -39,7 +39,7 @@ If your workspace has several campaigns, a lead who starts the bot is routed to 
 
 ## Good to know
 
-- **Telegram can't message new leads first.** A bot can only reply to people who started it, so Telegram can't be a campaign's primary follow-up channel for ad leads. Use WhatsApp, Email or SMS for the first message — the lead can continue on Telegram.
+- **Telegram can't message new leads first.** A bot can only reply to people who started it, so Telegram can't be a campaign's first-message channel for ad leads. Use WhatsApp, Email or SMS for the first message — the lead can continue on Telegram.
 - **One bot, one channel.** A bot token can be connected to only one channel across all of [[ app.name ]]. Don't use the same token anywhere else (another platform, another workspace).
 - Human agents can get **handoff alerts** from this bot — see [Human agents](../human-agents.md#telegram-chat-id).
 

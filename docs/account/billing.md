@@ -30,11 +30,28 @@ Auto-renew is **off until you turn it on** — no surprise charges. Turning it o
 
 ### Cancel
 
-Click **Cancel Subscription**. *Your plan stays active until the end date and won't renew after that — automatic charges stop right away. You'll lose access to the app when it ends; your setup and data are kept.*
+Click **Cancel Subscription**. *Your plan stays active until the end date and won't renew after that — automatic charges stop right away. You'll lose access to the app when it ends.* Your account, setup and billing records are kept; your lead data is deleted 90 days later — see [What happens to your data](#what-happens-to-your-data-after-your-plan-ends).
 
 ### Grace period
 
 If a plan ends without renewal, access continues for **2 days** (**Grace Period**, **Days Remaining**). After that the app locks — Team & Workspace, Account and Billing stay open so you can renew.
+
+### What happens to your data after your plan ends
+
+Once your access ends (2 days after an unpaid plan's end date, or when a cancellation takes effect), your lead data is kept for **90 days**, then permanently deleted.
+
+| | |
+|---|---|
+| **Deleted after 90 days** | All leads and their contact details, form answers, conversations and messages, scheduled and sent follow-ups, product enquiries, lead status history, handoffs and web chat links |
+| **Always kept** | Your account, workspace, team members and roles; your setup (campaigns, products, channels, AI models, connections, knowledge); your plan, orders, payments and invoices |
+
+- The workspace owner gets an email **30 days, 7 days and 1 day** before the deletion date. Each one lists what will be deleted and what is kept.
+- While the workspace is locked, your AI agents don't answer leads and new leads from your lead sources aren't added.
+- **Renew before the deletion date and nothing is deleted** — your leads and conversations stay exactly as they are.
+- Renewing after the deletion date gives you your workspace and setup back, but it starts with no leads. Deleted data can't be recovered.
+
+!!! warning
+    If you want to keep a copy of your leads, export them from **Leads** → **Export** (if your plan includes data export) before your plan ends. Once the app is locked you can't export them.
 
 ## Checkout
 
@@ -60,7 +77,7 @@ The price shown at checkout is exactly what you're charged.
 How much of each plan limit you're using, with **Near Limit** and **Limit Reached** badges:
 
 - **Products (nurtures)**, **Team seats**, **AI model connections**, **Channel connections**, **Handoff agents**, **Custom roles**
-- **Meta lead forms**, **Google Ads lead forms**, **Google Sheets connections**, **Spreadsheet imports**
+- **Meta lead forms**, **Google Ads lead forms**
 - **New leads per month** — resets monthly on the day your subscription started (also on yearly plans).
 
 Limits on records (campaigns, channels…) don't reset on renewal. Channel connections count every saved channel, active or not.

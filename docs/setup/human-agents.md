@@ -56,7 +56,7 @@ WhatsApp is no longer offered for new agents: WhatsApp only delivers these alert
 
 ## How agents are chosen
 
-Each nurture campaign picks an **agent assignment strategy** in its [AI & channels step](../nurture-campaigns/ai-and-channels.md#agent-assignment-strategy):
+Each nurture campaign picks an **agent assignment strategy** in its [AI & handoff step](../nurture-campaigns/ai-and-handoff.md#agent-assignment-strategy):
 
 | Strategy | How it works | Best for |
 |---|---|---|

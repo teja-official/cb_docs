@@ -51,18 +51,13 @@ Start with the section that matches what you see. Most problems come down to som
 
     [Google Ads guide](../setup/lead-sources/google-ads.md#not-receiving-leads)
 
-??? question "Google Sheets"
-    - The connection isn't showing **Reconnect required**.
-    - New leads are **new rows** — edited rows aren't re-imported.
-    - The mapped columns haven't been renamed or moved.
-
 ## Leads come in but get no first message
 
 ??? question "Check the message status"
-    Open the connection in **Lead Sources** and look at **Message status**. **Failed** shows the reason; **Skipped** means there was nothing to send to (no valid email/phone) or the greeting was set to *Ignore*.
+    Open the connection in **Lead Sources** and look at **Message status**. **Failed** shows the reason; **Skipped** means there was nothing to send to (no valid email/phone).
 
 ??? question "Common causes"
-    - The campaign's **primary follow-up channel** is inactive, or was removed.
+    - The campaign's **first-message channel** is inactive, or was removed.
     - WhatsApp: no approved **greeting template** saved on the channel.
     - The lead has no email/phone for that channel.
     - The AI model has no credit, or no AI model is active.
@@ -77,9 +72,10 @@ Start with the section that matches what you see. Most problems come down to som
     - The provider account has credit.
     - The campaign is **active** and the channel is enabled on it.
     - Someone hasn't **taken over** the conversation (the AI stops while an agent is in control).
+    - The AI model itself failed — for example the provider was overloaded, the key was rejected or the account ran out of credit. The lead **isn't shown any error**; their message waits in **Conversations**. You get an **AI couldn't reply** notification (and the owner an error email). If you have human agents, the conversation is handed to one of them so a person answers. A follow-up the lead asked for is tried again a few times, 15 minutes apart, while the outage lasts.
 
 ??? question "Wrong or vague answers"
-    - The answer isn't in the knowledge base — add it (a **Q&A** pair is the most direct fix).
+    - The answer isn't in the knowledge base — add it (a **Q:**/**A:** pair in the **FAQs** block is the most direct fix).
     - Content is vague or marketing-style — rewrite it as specific facts.
     - You changed the knowledge base but didn't **Process KB** again.
     - Test in **Test Chat** until it's right. [Knowledge base](../nurture-campaigns/knowledge-base.md#writing-tips)

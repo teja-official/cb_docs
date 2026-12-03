@@ -26,7 +26,7 @@ Everything a nurture campaign needs before it can talk to leads lives under **Se
 
     ---
 
-    Meta Ads, Google Ads, Google Sheets and spreadsheet uploads.
+    Meta Ads and Google Ads lead forms.
 
 </div>
 

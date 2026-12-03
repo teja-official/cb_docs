@@ -3,7 +3,7 @@
 ## Product
 
 ??? question "Which ad platforms does it work with?"
-    Meta Lead Ads (Facebook and Instagram lead forms) and Google Ads lead forms. Connect your account once and every new lead is picked up automatically. You can also import leads from Google Sheets or a CSV/Excel file.
+    Meta Lead Ads (Facebook and Instagram lead forms) and Google Ads lead forms. Connect your account once and every new lead is picked up automatically. Importing leads from Google Sheets or a CSV/Excel file isn't available right now.
 
 ??? question "How quickly does a lead get a reply?"
     As soon as the lead reaches us, the AI writes and sends the first message. That normally means seconds after the form is submitted, at any hour.
@@ -67,4 +67,4 @@
     API keys, tokens and passwords are encrypted before they're stored and are never shown again. Each workspace's data is kept separate.
 
 ??? question "What happens to my data if I cancel?"
-    You keep access until your paid period ends. After that the app is locked, but your setup and data are kept — renew to pick up where you left off.
+    You keep access until your paid period ends. After that the app is locked. Your account, workspace, setup and billing records are kept, but your leads and all their conversations are permanently deleted **90 days** after your access ends. We email the workspace owner 30 days, 7 days and 1 day before. Renew before the deletion date and nothing is deleted. See [Billing & plans](../account/billing.md#what-happens-to-your-data-after-your-plan-ends).

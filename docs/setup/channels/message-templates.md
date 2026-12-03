@@ -10,7 +10,7 @@ You add templates inside the channel: **Channels → Add Channel / Edit Channel*
 
 - Leads who **message you first** can be answered with normal messages for 24 hours after their last message — no template needed.
 - To **message a lead first** (leads from Meta or Google ads), or after that 24-hour window, Meta requires an **approved template**.
-- WhatsApp can only be chosen as a campaign's **primary follow-up channel** once a greeting template is saved.
+- WhatsApp can only be chosen as a campaign's **first-message channel** once a greeting template is saved.
 
 ### Add a greeting template
 
@@ -67,19 +67,3 @@ From then on, the first SMS to every new lead uses this template. Replies to lea
 
 !!! note "Variable rules for SMS"
     Numbered or named variables, never both. Numbered ones must run 1, 2, 3… without gaps.
-
-## Spreadsheet & Sheets greetings
-
-Leads imported from [Google Sheets](../lead-sources/google-sheets.md) or a [spreadsheet upload](../lead-sources/spreadsheet-upload.md) on Email or SMS get a greeting you review during setup. It can use these variables:
-
-| Variable | Filled with |
-|---|---|
-| `{{lead_name}}` | Lead's full name |
-| `{{first_name}}` | Lead's first name |
-| `{{email}}` | Lead's email address |
-| `{{phone}}` | Lead's phone number |
-| `{{product_name}}` | Nurture / product name |
-| `{{business_name}}` | Your workspace name |
-| `{{chat_link}}` | The lead's [web chat link](../../engage/web-chat.md) (added automatically if you leave it out) |
-
-Columns from your sheet can be used as variables too.

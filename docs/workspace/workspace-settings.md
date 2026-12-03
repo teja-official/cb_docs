@@ -5,7 +5,7 @@ Lead-messaging rules for the whole workspace. Viewing needs `app_settings.view`;
 <span class="tj-path">Workspace › **Settings**</span>
 
 !!! info "Per-campaign follow-ups are elsewhere"
-    The schedule of no-reply follow-ups (how many, and when) is set per campaign in the [AI & channels step](../nurture-campaigns/ai-and-channels.md#follow-up-automatically-when-a-lead-doesnt-reply). This page sets the rules every campaign follows.
+    The schedule of no-reply follow-ups (how many, and when) is set per campaign in the [Channels & follow-ups step](../nurture-campaigns/channels-and-follow-ups.md#follow-up-when-a-lead-doesnt-reply-to-the-greeting). This page sets the rules every campaign follows.
 
 ## Quiet hours
 

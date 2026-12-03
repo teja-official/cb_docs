@@ -14,7 +14,7 @@ A **channel** is a messaging platform leads can reach you on — and the AI uses
 | [**SMS**](sms.md) | Twilio | Yes (optional template) | Yes (webhook you paste into Twilio) |
 
 !!! info "Which channel should send the first message?"
-    Leads from ad forms haven't talked to you yet. A campaign's **primary follow-up channel** must be one that can message them first: WhatsApp with a saved template, Email with SMTP, or SMS. See [Primary follow-up channel](../../nurture-campaigns/ai-and-channels.md#primary-follow-up-channel).
+    Leads from ad forms haven't talked to you yet. A campaign's **first-message channel** must be one that can message them first: WhatsApp with a saved template, Email with SMTP, or SMS. See [First message to new leads](../../nurture-campaigns/channels-and-follow-ups.md#first-message-to-new-leads).
 
 ## Add a channel
 

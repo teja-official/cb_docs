@@ -26,7 +26,7 @@ Repeat for every lead form. The same URL and key work for all forms in the conne
 
 ## Good to know
 
-- Google only sends **new** submissions after the webhook is saved. To bring in older leads, download them from Google Ads (**Lead form → Download leads**) and use a [spreadsheet upload](../setup/lead-sources/spreadsheet-upload.md).
+- Google only sends **new** submissions after the webhook is saved. Leads submitted before that aren't brought in.
 - Regenerating the key in [[ app.name ]] breaks every form still using the old one — update them all.
 - Ask for a **phone number or email** in the form — the AI needs at least one to reach the lead.
 

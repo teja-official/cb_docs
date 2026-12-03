@@ -13,7 +13,7 @@ Each campaign card shows its status, number of **Leads**, **Channels** and **Ton
 
 | Action | What it does |
 |---|---|
-| **Edit** / **Continue Editing** | Opens the wizard. Drafts reopen on the step you left. |
+| **Edit** / **Continue Editing** | Opens campaign setup. Drafts reopen on the step you left; published campaigns open on **Review**. |
 | **Activate** | Starts the campaign: the AI answers its leads and follows up. |
 | **Deactivate** (pause) | *Leads on this campaign will stop receiving AI follow-up until you reactivate it.* |
 | **Delete** | A draft is removed permanently. For a published campaign, all associated leads and conversations lose their nurture reference. |
@@ -23,7 +23,7 @@ Each campaign card shows its status, number of **Leads**, **Channels** and **Ton
 
 ## Changing a live campaign
 
-You can edit any step of a published campaign and click **Save Changes**. If you change the knowledge base or instructions, press **Process KB** again so the AI searches the updated content. Your changes can't be saved past the Knowledge Base step until processing succeeds.
+You can edit any step of a published campaign and click **Save changes** on the Review step. If you change the knowledge base or AI instructions, press **Process KB** again so the AI searches the updated content. You can't continue past the Knowledge step until processing succeeds.
 
 ## Campaign analytics
 

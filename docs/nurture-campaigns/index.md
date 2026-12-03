@@ -23,21 +23,25 @@ You need at least one **active** [AI model](../setup/ai-models.md) and one **act
 
 -   :lucide-wand-sparkles:{ .lg } **[Create a campaign](create-a-campaign.md)**
 
-    The 4-step wizard at a glance, drafts and saving.
+    The 5-step setup at a glance, saving, and how errors are shown.
 
--   :lucide-file-text:{ .lg } **[Step 1: Basic info](basic-info.md)**
+-   :lucide-file-text:{ .lg } **[Step 1: Basics](basic-info.md)**
 
-    Product name, deep link ID, description, timezone.
+    Product name, description, deep link ID, timezone.
 
--   :lucide-sliders-horizontal:{ .lg } **[Step 2: AI & channels](ai-and-channels.md)**
+-   :lucide-sliders-horizontal:{ .lg } **[Step 2: AI & handoff](ai-and-handoff.md)**
 
-    Model, tone, handoff thresholds, channels, follow-ups, agent assignment.
+    Model, tone, handoff thresholds, agent assignment.
 
--   :lucide-library:{ .lg } **[Step 3: Knowledge base](knowledge-base.md)**
+-   :lucide-messages-square:{ .lg } **[Step 3: Channels & follow-ups](channels-and-follow-ups.md)**
 
-    Knowledge blocks, Q&A, instructions, Process KB and Test Chat.
+    Channels, the first message to new leads, follow-ups, stop rules.
 
--   :lucide-rocket:{ .lg } **[Step 4: Preview & publish](preview-and-publish.md)**
+-   :lucide-library:{ .lg } **[Step 4: Knowledge](knowledge-base.md)**
+
+    Knowledge blocks, FAQs, AI instructions, Process KB and Test Chat.
+
+-   :lucide-rocket:{ .lg } **[Step 5: Review & publish](review-and-publish.md)**
 
     Final review, then go live.
 

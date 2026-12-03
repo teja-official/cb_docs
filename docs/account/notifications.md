@@ -17,7 +17,7 @@ Choose which categories appear in **Account settings → In-app notifications**:
 | **AI & knowledge base** | Knowledge base ready or failed, low AI confidence. |
 | **Billing** | Payments and subscription changes. |
 | **Team** | Invitations sent to you and accepted by others. |
-| **Lead sources** | Imports and reconnect requests. |
+| **Lead sources** | Reconnect requests and lead source problems. |
 
 These settings apply in this and every workspace you use.
 

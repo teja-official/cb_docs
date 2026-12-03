@@ -22,7 +22,7 @@ Choose WhatsApp, Telegram, Email or SMS, enter the credentials, and turn the cha
 [:octicons-arrow-right-24: Channels](../setup/channels/index.md)
 
 !!! info "To message ad leads first, you need an outbound channel"
-    Leads from ad forms haven't messaged you yet, so the first message must go out on **WhatsApp (with an approved template)**, **Email (SMTP)** or **SMS**. Telegram only works once the lead messages your bot. See [Primary follow-up channel](../nurture-campaigns/ai-and-channels.md#primary-follow-up-channel).
+    Leads from ad forms haven't messaged you yet, so the first message must go out on **WhatsApp (with an approved template)**, **Email (SMTP)** or **SMS**. Telegram only works once the lead messages your bot. See [First message to new leads](../nurture-campaigns/channels-and-follow-ups.md#first-message-to-new-leads).
 
 ## 3. Add human agents *(recommended)*
 
@@ -36,7 +36,7 @@ Pick workspace members who should take over conversations, and choose where they
 
 <span class="tj-path">Engage › **Nurture Campaigns** › **New Nurture**</span>
 
-Four steps: basic info, AI & channels, knowledge base (process it and try **Test Chat**), then preview and publish.
+Five steps: basics, AI & handoff, channels & follow-ups, knowledge (process it and try **Test Chat**), then review and publish.
 
 [:octicons-arrow-right-24: Create a campaign](../nurture-campaigns/create-a-campaign.md)
 
@@ -44,7 +44,7 @@ Four steps: basic info, AI & channels, knowledge base (process it and try **Test
 
 <span class="tj-path">Setup › **Lead Sources** › **Add Connection**</span>
 
-Connect Meta Ads or Google Ads lead forms (or a Google Sheet / spreadsheet) and choose the campaign each one feeds.
+Connect Meta Ads or Google Ads lead forms and choose the campaign each one feeds.
 
 [:octicons-arrow-right-24: Lead sources](../setup/lead-sources/index.md)
 

@@ -95,17 +95,16 @@ nav:
           - setup/lead-sources/index.md
           - Meta Ads: setup/lead-sources/meta-ads.md
           - Google Ads: setup/lead-sources/google-ads.md
-          - Google Sheets: setup/lead-sources/google-sheets.md
-          - Spreadsheet upload: setup/lead-sources/spreadsheet-upload.md
           - Managing connections: setup/lead-sources/managing-connections.md
 
   - Nurture campaigns:
       - nurture-campaigns/index.md
       - Create a campaign: nurture-campaigns/create-a-campaign.md
-      - "Step 1: Basic info": nurture-campaigns/basic-info.md
-      - "Step 2: AI & channels": nurture-campaigns/ai-and-channels.md
-      - "Step 3: Knowledge base": nurture-campaigns/knowledge-base.md
-      - "Step 4: Preview & publish": nurture-campaigns/preview-and-publish.md
+      - "Step 1: Basics": nurture-campaigns/basic-info.md
+      - "Step 2: AI & handoff": nurture-campaigns/ai-and-handoff.md
+      - "Step 3: Channels & follow-ups": nurture-campaigns/channels-and-follow-ups.md
+      - "Step 4: Knowledge": nurture-campaigns/knowledge-base.md
+      - "Step 5: Review & publish": nurture-campaigns/review-and-publish.md
       - Follow-ups: nurture-campaigns/follow-ups.md
       - Manage campaigns: nurture-campaigns/manage-campaigns.md
 

@@ -6,7 +6,7 @@
 
 ```mermaid
 flowchart TD
-    A["Lead source: Meta Ads, Google Ads, Sheets, upload"] --> B["Nurture campaign (one product)"]
+    A["Lead source: Meta Ads, Google Ads"] --> B["Nurture campaign (one product)"]
     B --> C["AI writes the first message"]
     C --> D["Sent on WhatsApp, Telegram, Email or SMS"]
     D --> E["Lead replies"]
@@ -17,8 +17,8 @@ flowchart TD
 
 <div class="steps" markdown>
 
-1. **A lead arrives.** It comes from a connected [lead source](../setup/lead-sources/index.md) (a Meta or Google Ads lead form, a Google Sheet or an uploaded file), or the lead messages one of your [channels](../setup/channels/index.md) directly.
-2. **The AI sends the first message** on the campaign's primary follow-up channel — usually seconds after the form is submitted, at any hour.
+1. **A lead arrives.** It comes from a connected [lead source](../setup/lead-sources/index.md) (a Meta or Google Ads lead form), or the lead messages one of your [channels](../setup/channels/index.md) directly.
+2. **The AI sends the first message** on the campaign's first-message channel — usually seconds after the form is submitted, at any hour.
 3. **The AI holds the conversation.** It answers only from the campaign's [knowledge base](../nurture-campaigns/knowledge-base.md), in the tone you chose.
 4. **Follow-ups happen on their own.** If the lead doesn't reply, the AI follows up a few times, outside quiet hours in the lead's own timezone. If the lead says "message me tomorrow", it comes back tomorrow. See [Follow-ups](../nurture-campaigns/follow-ups.md).
 5. **A person steps in when it matters.** When the lead asks for a person, gets upset, shows buying intent or the AI isn't sure, the conversation is [handed off](../engage/handoffs.md) to one of your [human agents](../setup/human-agents.md).
@@ -37,7 +37,7 @@ flowchart TD
 | **Knowledge base** | The facts the AI is allowed to use: product details, pricing, FAQs, policies. The AI never makes things up beyond it. |
 | **Lead** | A prospect, captured from a lead source or from an inbound message. |
 | **Conversation** | A chat between a lead and the AI (or an agent) on one channel. |
-| **Lead source** | An integration that brings leads in: Meta Ads, Google Ads, Google Sheets or a spreadsheet upload. |
+| **Lead source** | An integration that brings leads in: Meta Ads or Google Ads. |
 | **Human agent** | A workspace member who receives handoffs. Each has a priority, a capacity and an alert channel. |
 | **Handoff** | Passing a conversation from the AI to a human agent. Agents can release it back to the AI later. |
 

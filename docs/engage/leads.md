@@ -10,7 +10,7 @@ Every prospect — captured from a lead source or from an inbound message — is
 |---|---|
 | **Nurture** | The product the lead is on now (the one they enquired about most recently). |
 | **Email** / **Phone** | Contact details. |
-| **Source** | Where they came from: an ad platform, a sheet or upload, or the channel they first messaged on. |
+| **Source** | Where they came from: an ad platform, or the channel they first messaged on. |
 | **Captured** | When the lead was created. |
 | **Engaged** | When they first engaged in a conversation. |
 | **Next follow-up** | The next scheduled automatic message, if any. |

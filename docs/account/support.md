@@ -25,7 +25,7 @@ Report a problem, ask a question or suggest an improvement — right from the ap
 | **Feature request** | Suggest something new the app can't do yet. |
 | **Support / Help** | Questions, setup help or how-to guidance. |
 | **Billing & payments** | Plans, payments, invoices, coupons or refunds. |
-| **Integrations & channels** | Lead sources (Meta, Google Ads, Sheets) or messaging channels. |
+| **Integrations & channels** | Lead sources (Meta, Google Ads) or messaging channels. |
 | **Other** | Anything else you'd like to tell us. |
 
 ## Track your tickets

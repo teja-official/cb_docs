@@ -36,7 +36,7 @@ Step-by-step instructions for each provider are in [AI provider API keys](../thi
 
 ## Active models
 
-- A campaign uses the AI model chosen in its [AI & channels step](../nurture-campaigns/ai-and-channels.md#ai-model). Only **active** models can be chosen.
+- A campaign uses the AI model chosen in its [AI & handoff step](../nurture-campaigns/ai-and-handoff.md#ai-model). Only **active** models can be chosen.
 - If a campaign's model is deactivated, the campaign falls back to another active model — or **stops responding** if there's none.
 - Click **Set Active** or **Deactivate** on a card to change it. If your plan allows one active model, activating another switches over to it.
 

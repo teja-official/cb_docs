@@ -28,7 +28,7 @@ What you see depends on your [role and permissions](../workspace/team-and-roles.
 | **Setup** | :lucide-brain: **AI Models** | AI providers and API keys. [AI models](../setup/ai-models.md) |
 | | :lucide-radio: **Channels** | WhatsApp, Telegram, Email, SMS. [Channels](../setup/channels/index.md) |
 | | :lucide-users: **Human Agents** | Who receives handoffs. [Human agents](../setup/human-agents.md) |
-| | :lucide-puzzle: **Lead Sources** | Meta Ads, Google Ads, Sheets, uploads. [Lead sources](../setup/lead-sources/index.md) |
+| | :lucide-puzzle: **Lead Sources** | Meta Ads, Google Ads. [Lead sources](../setup/lead-sources/index.md) |
 | **Workspace** | :lucide-blocks: **Team & Workspace** | Members, invitations, roles. [Team & roles](../workspace/team-and-roles.md) |
 | | :lucide-settings: **Settings** | Workspace messaging rules. [Workspace settings](../workspace/workspace-settings.md) |
 

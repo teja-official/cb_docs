@@ -9,11 +9,11 @@ A **handoff** passes a conversation from the AI to one of your [human agents](..
 - The AI **isn't sure** — its confidence drops below the **AI Confidence Threshold**.
 - The lead **shows buying intent** — *Ready to buy · handed to …*.
 
-Thresholds are set per campaign in [AI & channels](../nurture-campaigns/ai-and-channels.md#handoff-thresholds).
+Thresholds are set per campaign in [AI & handoff](../nurture-campaigns/ai-and-handoff.md#handoff-thresholds).
 
 ## Who gets it
 
-The campaign's [agent assignment strategy](../nurture-campaigns/ai-and-channels.md#agent-assignment-strategy) picks the agent: **Round Robin**, **Least Busy**, **Priority Based** or **Broadcast** (everyone available is alerted and the first to respond claims it). Only agents marked **Available for handoffs** and below their **Max concurrent chats** are chosen.
+The campaign's [agent assignment strategy](../nurture-campaigns/ai-and-handoff.md#agent-assignment-strategy) picks the agent: **Round Robin**, **Least Busy**, **Priority Based** or **Broadcast** (everyone available is alerted and the first to respond claims it). Only agents marked **Available for handoffs** and below their **Max concurrent chats** are chosen.
 
 ## How agents are alerted
 
