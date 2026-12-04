@@ -29,6 +29,20 @@ Start with the section that matches what you see. Most problems come down to som
 
     [SMS guide](../setup/channels/sms.md#troubleshooting)
 
+??? question "Messenger or Instagram"
+    - The channel is active, and **Edit Channel** shows **Webhook connected in Meta**. If not, click **Try again** or **Reconnect with Facebook**.
+    - Instagram: **Allow access to messages** is on in the Instagram app (*Settings › Messages and story replies › Message controls › Connected tools*).
+    - Test from an account that isn't an admin of the Page.
+    - Replies show *"Meta only allows replies … within 24 hours"*: the lead's last message is older than Meta allows. See [the 24-hour rule](../setup/channels/messenger.md#metas-24-hour-rule).
+
+??? question "Viber, LINE or Slack"
+    - The channel is active and **Edit Channel** shows the webhook as connected. Click **Try again** if it failed.
+    - LINE: **Use webhook** is switched on in the LINE Developers Console, and auto-response messages are off.
+    - Slack: the Request URL shows **Verified** in *Event Subscriptions*, and `message.im` is subscribed. Only direct messages to the app are answered.
+    - A message that couldn't be handled after several retries sends the owner an alert; it's kept, so support can process it again once the cause is fixed.
+
+    [Viber](../setup/channels/viber.md) · [LINE](../setup/channels/line.md) · [Slack](../setup/channels/slack.md)
+
 ??? question "Email replies"
     The channel needs **Incoming Mail (IMAP)** configured. Without it, email is outbound only.
 

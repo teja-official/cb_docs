@@ -16,9 +16,28 @@ Every prospect — captured from a lead source or from an inbound message — is
 | **Next follow-up** | The next scheduled automatic message, if any. |
 | **Status** | Where they are in the funnel (below). |
 
-Filter by **Channel** and **Status**, by **Nurture** (every lead who enquired about the product, even if they've moved on to another; with a status, the status on that product), by **Re-engagement** (*Follow-up scheduled*), by **Greeting reply** (*No reply after follow-ups*) and by **Captured Date**. Search and sort by any column.
+Filter by **Status** (tabs), **Source**, **Temperature** (on plans with lead scoring), **Follow-up**, **Opt-out** and **Captured** date. Search by name, email or phone, and sort by newest, oldest or name.
 
 Click a lead to open its details — name, contact details, the status on their current product, **Products** (below), status history, current product (or *Unassigned*) and **Assigned by** (how it got there: lead form, deep link, ad metadata, product name, AI identification, menu or manual), source, **Times engaged**, **Last engaged** — and all its **conversations** (nurture, channel, engage time and next follow-up for each).
+
+## Opt-outs
+
+US rules require that a lead who asks to stop isn't messaged again on that channel. A lead is opted out when they:
+
+- reply to a text with only **STOP** (or UNSUBSCRIBE, CANCEL, END, QUIT, STOPALL, REVOKE, OPT OUT),
+- click **Unsubscribe** at the bottom of an email,
+- ask to stop in their own words (*"please stop texting me"*), or
+- were already blocked by the carrier after an earlier STOP.
+
+What happens:
+
+- Nothing more is sent to that phone number by text, or to that email address, from your workspace. This also applies to other lead records with the same number or address, and to future form submissions.
+- Automatic follow-ups on that channel stop, and its open conversation closes as *Lead opted out*. Other channels keep working.
+- The lead **keeps their status**. A STOP or unsubscribe isn't a "no" to your product, so the lead stays in your funnel.
+- A badge (**No texts (STOP)** or **Unsubscribed**) shows on the lead in the table and in the lead panel, with how and when it happened. Use the **Opt-out** filter to list them. The CSV export has a column for each channel.
+- A lead who replies **START** gets texts again.
+
+For texting US numbers, also see [US texting registration (10DLC)](../third-party/us-texting-10dlc.md).
 
 ## One person, several products
 

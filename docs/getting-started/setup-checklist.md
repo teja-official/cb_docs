@@ -17,7 +17,7 @@ Add an AI provider, pick a model, paste your API key, click **Test**, and set it
 
 <span class="tj-path">Setup › **Channels** › **Add Channel**</span>
 
-Choose WhatsApp, Telegram, Email or SMS, enter the credentials, and turn the channel on.
+Choose Email, WhatsApp or SMS so the AI can message new leads first, and optionally reply channels like Messenger, Instagram or Telegram. Enter the credentials (or Continue with Facebook) and turn the channel on.
 
 [:octicons-arrow-right-24: Channels](../setup/channels/index.md)
 

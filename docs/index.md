@@ -36,7 +36,7 @@ Step-by-step guides for connecting your AI model, messaging channels and ad acco
 
     ---
 
-    WhatsApp, Telegram, Email or SMS — where the AI messages your leads.
+    Email, WhatsApp, SMS, Telegram, Messenger, Instagram, Viber, LINE or Slack — where the AI messages your leads.
 
     [:octicons-arrow-right-24: Channels](setup/channels/index.md)
 

@@ -89,6 +89,11 @@ nav:
           - Telegram: setup/channels/telegram.md
           - Email: setup/channels/email.md
           - SMS (Twilio): setup/channels/sms.md
+          - Messenger: setup/channels/messenger.md
+          - Instagram: setup/channels/instagram.md
+          - Viber: setup/channels/viber.md
+          - LINE: setup/channels/line.md
+          - Slack: setup/channels/slack.md
           - Message templates: setup/channels/message-templates.md
       - Human agents: setup/human-agents.md
       - Lead sources:
@@ -133,6 +138,7 @@ nav:
       - Meta app for WhatsApp: third-party/meta-whatsapp-cloud-api.md
       - Telegram BotFather: third-party/telegram-botfather.md
       - Twilio: third-party/twilio.md
+      - US texting registration (10DLC): third-party/us-texting-10dlc.md
       - Email providers (SMTP/IMAP): third-party/email-providers.md
       - AI provider API keys: third-party/ai-provider-keys.md
       - Meta Business Suite lead access: third-party/meta-lead-access.md

@@ -12,20 +12,38 @@ A **channel** is a messaging platform leads can reach you on — and the AI uses
 | [**Telegram**](telegram.md) | Telegram bot (BotFather) | No — the lead must message your bot first | Yes (webhook, registered automatically) |
 | [**Email**](email.md) | Any SMTP / IMAP mailbox | Yes | Yes, if you add IMAP |
 | [**SMS**](sms.md) | Twilio | Yes (optional template) | Yes (webhook you paste into Twilio) |
+| [**Messenger**](messenger.md) | Facebook Page (Continue with Facebook) | No — reply channel, 24-hour window | Yes (connected automatically) |
+| [**Instagram**](instagram.md) | Instagram professional account (Continue with Facebook) | No — reply channel, 24-hour window | Yes (connected automatically) |
+| [**Viber**](viber.md) | Viber bot | No — reply channel | Yes (webhook, registered automatically) |
+| [**LINE**](line.md) | LINE Official Account (Messaging API) | No — reply channel | Yes (webhook set automatically; switch on "Use webhook") |
+| [**Slack**](slack.md) | Slack app | No — reply channel | Yes (Request URL you paste into Slack) |
+
+On the Channels page the platforms are grouped the same way: **Can message new leads first** (Email, WhatsApp, SMS) and **Reply channels** (Telegram, Messenger, Instagram, Viber, LINE, Slack). A reply channel answers leads who write to you there; it can't start a conversation.
+
+### Channels by plan
+
+| Channel | Starter | Growth | Business | Scale |
+|---|---|---|---|---|
+| Email, WhatsApp, SMS, Telegram | ✓ | ✓ | ✓ | ✓ |
+| Messenger, Instagram | ✓ | ✓ | ✓ | ✓ |
+| Viber, LINE | — | ✓ | ✓ | ✓ |
+| Slack | — | — | ✓ | ✓ |
+
+A channel your plan doesn't include shows a :lucide-lock: lock and **Upgrade to add**.
 
 !!! info "Which channel should send the first message?"
-    Leads from ad forms haven't talked to you yet. A campaign's **first-message channel** must be one that can message them first: WhatsApp with a saved template, Email with SMTP, or SMS. See [First message to new leads](../../nurture-campaigns/channels-and-follow-ups.md#first-message-to-new-leads).
+    Leads from ad forms haven't talked to you yet. A campaign's **first-message channel** must be one that can message them first: WhatsApp with a saved template, Email with SMTP, or SMS. Messenger, Instagram, Viber, LINE, Slack and Telegram only allow a business to message someone who wrote to it first (Messenger and Instagram only within 24 hours of their last message), so they can't be. See [First message to new leads](../../nurture-campaigns/channels-and-follow-ups.md#first-message-to-new-leads).
 
 ## Add a channel
 
 <div class="steps" markdown>
 
 1. Go to **Channels** and click **Add Channel**.
-2. Choose a platform.
+2. Choose a platform. For **Messenger** and **Instagram** you click **Continue with Facebook** and pick your Page instead of typing credentials — see their pages.
 3. Enter a **Connection Name** (e.g. *Sales WhatsApp*) and the platform's credentials. Each field has a hint; the :lucide-circle-help: button opens the full setup guide.
 4. Leave **Activate channel** on to start using it right away. Your first channel is activated automatically.
 5. Click **Add Channel**.
-6. For WhatsApp and SMS, the next screen shows the webhook status or the **Webhook URL** to copy. See each channel's page.
+6. For WhatsApp, SMS, Viber, LINE and Slack, the next screen shows the webhook status or the **Webhook URL** to copy. See each channel's page.
 
 </div>
 
@@ -35,7 +53,7 @@ Each saved channel shows:
 
 - **Status** — active or inactive. Only **active** channels send and receive messages; inactive channels reject incoming webhooks.
 - <span class="tj-badge tj-badge--warning">Incomplete</span> — required details are missing. For Telegram it says <span class="tj-badge tj-badge--warning">Webhook pending</span> until the bot's webhook is registered.
-- :lucide-copy: **Webhook URL** (WhatsApp, SMS) — copy it to paste into Meta or Twilio.
+- :lucide-copy: **Webhook URL** (WhatsApp, SMS, Viber, LINE, Slack) — copy it to paste into the provider's console.
 - **IMAP indicator** (Email) — whether lead replies are received automatically or the channel is outbound only.
 
 Use the search box to find a channel by name or type.
@@ -69,4 +87,30 @@ Use the search box to find a channel by name or type.
 
     Account SID, Auth Token, number and webhook.
 
+-   :lucide-message-circle:{ .lg } **[Messenger](messenger.md)**
+
+    Continue with Facebook and choose your Page.
+
+-   :lucide-instagram:{ .lg } **[Instagram](instagram.md)**
+
+    Professional account linked to a Page, then Continue with Facebook.
+
+-   :lucide-phone:{ .lg } **[Viber](viber.md)**
+
+    Bot authentication token; webhook registered for you.
+
+-   :lucide-message-square:{ .lg } **[LINE](line.md)**
+
+    Channel secret and access token; switch on "Use webhook".
+
+-   :lucide-slack:{ .lg } **[Slack](slack.md)**
+
+    Bot token, signing secret and the Request URL.
+
 </div>
+
+## No message is lost
+
+For Messenger, Instagram, Viber, LINE and Slack, every incoming message is checked against the platform's signature and **stored before it is answered**. If answering fails — the AI provider is down, a database hiccup — it is retried automatically (after 30 seconds, 2, 10 and 30 minutes, then 2 hours). If it still fails, the workspace owner gets an alert and the message is kept so support can process it again. A platform re-sending the same message never produces a second reply.
+
+Replies that fail to send are retried when the failure is temporary (network, rate limit, platform outage), and the owner is alerted when a reply can't be delivered.

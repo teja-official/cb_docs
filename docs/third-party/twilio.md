@@ -38,6 +38,9 @@ After adding the channel in [[ app.name ]], copy its **Webhook URL**, then:
 
 Leave **Status callback URL** empty.
 
+!!! warning "Changed your Auth Token?"
+    [[ app.name ]] checks Twilio's signature on every incoming text, using the **Auth Token** saved in the channel. After you rotate the token in Twilio, paste the new one into the channel in [[ app.name ]], or incoming texts are refused.
+
 ## 4. *(Optional)* Create a Content Template
 
 For countries or carriers that require registered templates:
@@ -53,7 +56,7 @@ For countries or carriers that require registered templates:
 ## Compliance and limits
 
 - **Trial accounts** can only text numbers added under **Phone Numbers → Verified Caller IDs**, and prefix messages with a trial notice. Upgrade the account for real use.
-- **United States**: business texting to US numbers needs **A2P 10DLC** registration (or a verified toll-free number).
+- **United States**: texting US numbers needs **A2P 10DLC** registration or a verified toll-free number. Unregistered numbers are blocked. See [US texting registration (10DLC)](us-texting-10dlc.md).
 - **India**: business SMS needs **DLT** registration of your sender ID and templates.
 - Other countries have their own rules — see Twilio's regulatory guidance before sending.
 - Twilio bills every message, including [agent alerts](../setup/human-agents.md#sms).

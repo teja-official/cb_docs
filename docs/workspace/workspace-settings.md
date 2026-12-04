@@ -44,6 +44,16 @@ Only a person can mark a lead **Converted**. When a **Qualified** lead isn't mar
 | **Remind the agent after (hours Qualified)** | 24 | 1–720. With no agent on the lead, admins get the reminder. |
 | **Report to admins after (hours Qualified)** | 72 | 1–2160, later than the reminder. Sooner if the agent is unreachable at reminder time: offline for a day, set to unavailable, or no longer in the workspace. |
 
+## Email compliance
+
+US law (CAN-SPAM) requires every email to a lead to show your business's postal address.
+
+| Setting | Default | Notes |
+|---|---|---|
+| **Business postal address** | Empty | Up to 300 characters. A street address, or a PO box registered with USPS. |
+
+Each email to a lead ends with your workspace name, this address and an **Unsubscribe** link. Emails also carry one-click unsubscribe headers, which Gmail and Yahoo require from bulk senders. Leads who unsubscribe are listed under [Leads → Opt-outs](../engage/leads.md#opt-outs).
+
 ## Lead chat links
 
 The personal [web chat link](../engage/web-chat.md) sent to leads by SMS or email.

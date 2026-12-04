@@ -8,7 +8,7 @@
 flowchart TD
     A["Lead source: Meta Ads, Google Ads"] --> B["Nurture campaign (one product)"]
     B --> C["AI writes the first message"]
-    C --> D["Sent on WhatsApp, Telegram, Email or SMS"]
+    C --> D["Sent on WhatsApp, Email, SMS or the channel the lead wrote on"]
     D --> E["Lead replies"]
     E --> F{"Needs a person?"}
     F -- "no" --> C
@@ -32,7 +32,7 @@ flowchart TD
 |---|---|
 | **Workspace** | Your team's space. Everything — campaigns, channels, leads, billing — belongs to a workspace. You own one and can be invited to others. |
 | **AI model** | The AI provider, model and API key the platform uses to write messages (OpenAI, Google Gemini, Anthropic Claude, OpenRouter and more). You bring your own key. |
-| **Channel** | A messaging connection the AI talks through: WhatsApp, Telegram, Email or SMS (Twilio). |
+| **Channel** | A messaging connection the AI talks through: Email, WhatsApp, SMS (Twilio), or a reply channel — Telegram, Messenger, Instagram, Viber, LINE, Slack. |
 | **Nurture campaign** (or *nurture*) | One product or offer. It holds the knowledge base, tone, channels, follow-up schedule and handoff rules. Create one campaign per product. |
 | **Knowledge base** | The facts the AI is allowed to use: product details, pricing, FAQs, policies. The AI never makes things up beyond it. |
 | **Lead** | A prospect, captured from a lead source or from an inbound message. |

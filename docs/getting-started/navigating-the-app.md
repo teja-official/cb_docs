@@ -26,7 +26,7 @@ What you see depends on your [role and permissions](../workspace/team-and-roles.
 | | :lucide-bot-message-square: **Conversations** | The live inbox. [Conversations](../engage/conversations.md) |
 | | :lucide-book-user: **Leads** | Every lead and its status. [Leads](../engage/leads.md) |
 | **Setup** | :lucide-brain: **AI Models** | AI providers and API keys. [AI models](../setup/ai-models.md) |
-| | :lucide-radio: **Channels** | WhatsApp, Telegram, Email, SMS. [Channels](../setup/channels/index.md) |
+| | :lucide-radio: **Channels** | Email, WhatsApp, SMS, Telegram, Messenger, Instagram, Viber, LINE, Slack. [Channels](../setup/channels/index.md) |
 | | :lucide-users: **Human Agents** | Who receives handoffs. [Human agents](../setup/human-agents.md) |
 | | :lucide-puzzle: **Lead Sources** | Meta Ads, Google Ads. [Lead sources](../setup/lead-sources/index.md) |
 | **Workspace** | :lucide-blocks: **Team & Workspace** | Members, invitations, roles. [Team & roles](../workspace/team-and-roles.md) |

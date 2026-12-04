@@ -20,6 +20,11 @@ New leads from ads and lead forms haven't written to you yet. This is the channe
 
 If none of your selected channels qualifies, the card says so. Leads who message you first are still answered.
 
+Telegram, Messenger, Instagram, Viber, LINE and Slack are never listed here: those platforms only let a business message someone who wrote to it first, and we don't know a new lead's account on them until they do. Add them to the campaign so the AI answers leads who message you there.
+
+!!! note "Messenger and Instagram: the 24-hour window"
+    Meta allows messages only within 24 hours of the lead's last message (7 days for a team member's reply, or for leads from Click-to-Messenger / Instagram Direct ads). A follow-up due after that is sent by Email, SMS or WhatsApp instead when the lead gave those details; otherwise the owner gets an alert. See [Messenger](../setup/channels/messenger.md#metas-24-hour-rule).
+
 ## When leads go quiet
 
 ### Follow up when a lead doesn't reply to the greeting

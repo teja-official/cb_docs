@@ -52,6 +52,7 @@ The channel list shows which mode each email channel is in. With IMAP, the mailb
 ## Good to know
 
 - Emails to leads include their personal [web chat link](../../engage/web-chat.md), so they can continue in the browser.
+- Every email to a lead ends with your workspace name, your [business postal address](../../workspace/workspace-settings.md#email-compliance) and an **Unsubscribe** link (US law requires these). A lead who unsubscribes gets no more emails. See [Leads → Opt-outs](../../engage/leads.md#opt-outs).
 - Use a mailbox dedicated to lead follow-up. The AI only answers threads it started, but a busy shared inbox makes things harder to follow.
 - Ask agents to add your sending address to their contacts so [handoff alerts](../human-agents.md#email) don't land in spam.
 

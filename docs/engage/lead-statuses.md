@@ -84,7 +84,8 @@ On every reply, the AI says whether this message shows the lead is **qualified**
 - **Stop if not interested** (per campaign, in [step 2](../nurture-campaigns/channels-and-follow-ups.md#when-a-lead-says-no)):
     - **On** (default): when the lead declines, the AI says a short goodbye, every pending follow-up is cancelled and the conversation closes as *Lead not interested*.
     - **Off**: the lead is still marked Not interested, but the AI makes one gentle attempt to address their reason, and follow-ups already scheduled still go out.
-- **"Stop messaging me"** (*"stop"*, *"unsubscribe"*) always stops everything, whatever the setting.
+- **"Stop messaging me"** in the lead's own words always stops everything, whatever the setting. On SMS and email the number or address also goes on the [opt-out list](leads.md#opt-outs).
+- A text that is **only** a keyword like *STOP* or *UNSUBSCRIBE*, or a click on an email's unsubscribe link, doesn't go to the AI and **doesn't change the status**. Only that channel stops. See [Opt-outs](leads.md#opt-outs).
 
 ## Before a lead is marked Lost
 

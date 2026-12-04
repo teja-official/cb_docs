@@ -46,16 +46,18 @@ To use a Twilio Content Template for the first message, see [Message templates �
 ## Good to know
 
 - **Trial accounts** can only text numbers you've verified in the Twilio Console (**Verified Caller IDs**).
-- **Registration rules** — some countries require registration before texts are delivered (A2P 10DLC for US numbers, DLT in India). Check Twilio's regulatory guidance for your country.
+- **Registration rules**: some countries require registration before texts are delivered. For US numbers, see [US texting registration (10DLC)](../../third-party/us-texting-10dlc.md). India needs DLT. Check Twilio's regulatory guidance for other countries.
+- **STOP replies**: a lead who replies STOP is never texted again until they reply START. Their text follow-ups stop, and their status is kept. See [Leads → Opt-outs](../../engage/leads.md#opt-outs).
+- **Signed requests only**: incoming texts must carry Twilio's signature, which is checked with the channel's **Auth Token**. If you change the token in Twilio, update it here too.
 - Every message (including agent alerts) is billed by Twilio.
 - SMS to leads include their personal [web chat link](../../engage/web-chat.md).
 
 ## Troubleshooting
 
 ??? question "Texts never show up in Conversations"
-    Check that the channel is **active**, the URL was pasted exactly as copied, and the method is **POST**. Twilio's **Monitor → Logs → Errors** shows what Twilio received back.
+    Check that the channel is **active**, the URL was pasted exactly as copied, and the method is **POST**. Twilio's **Monitor → Logs → Errors** shows what Twilio received back. A **403** means the signature check failed: the **Auth Token** saved in the channel doesn't match your Twilio account's current one, or the URL in Twilio differs from the one shown here.
 
 ??? question "Outbound texts fail"
-    On a trial account, verify the recipient number first. Otherwise check the number's SMS capability for that country, and any registration requirement (10DLC, DLT).
+    On a trial account, verify the recipient number first. Otherwise check the number's SMS capability for that country, and any registration requirement ([10DLC](../../third-party/us-texting-10dlc.md), DLT). A message marked *opted out* went to a lead who replied STOP.
 
 [Official docs: Twilio incoming SMS webhook](https://www.twilio.com/docs/messaging/guides/webhook-request){ .md-button }

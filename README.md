@@ -24,12 +24,12 @@ docs/
 │   ├── ai-models.md
 │   ├── channels/               WhatsApp, Telegram, Email, SMS, message templates
 │   ├── human-agents.md
-│   └── lead-sources/           Meta Ads, Google Ads, Google Sheets, spreadsheet upload
-├── nurture-campaigns/          The 4-step wizard, follow-ups, managing campaigns
+│   └── lead-sources/           Meta Ads, Google Ads, managing connections
+├── nurture-campaigns/          The 5-step wizard, follow-ups, managing campaigns
 ├── engage/                     Conversations, handoffs, leads, web chat, dashboards
 ├── workspace/                  Team & roles, workspace settings (+ index for the tab)
 ├── account/                    Profile, account settings, notifications, billing, referrals, support
-├── third-party/                Provider-side setup: Meta, Telegram, Twilio, email, AI keys, Google Ads
+├── third-party/                Provider-side setup: Meta, Telegram, Twilio + US 10DLC, email, AI keys, Google Ads
 ├── help/                       Troubleshooting, FAQ, glossary, permissions reference
 ├── assets/
 │   ├── images/                 logo.svg, favicon.svg (the app's Zap mark)

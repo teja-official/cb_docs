@@ -16,7 +16,7 @@ Awaiting
 :   A conversation whose greeting was sent but the lead hasn't replied yet. Automatic follow-ups are scheduled.
 
 Channel
-:   A messaging connection: WhatsApp, Telegram, Email or SMS. [Channels](../setup/channels/index.md)
+:   A messaging connection: Email, WhatsApp, SMS, Telegram, Messenger, Instagram, Viber, LINE or Slack. [Channels](../setup/channels/index.md)
 
 Conversation
 :   A chat between a lead and the AI or an agent on one channel. Closes on inactivity, no response, or when the lead is done.

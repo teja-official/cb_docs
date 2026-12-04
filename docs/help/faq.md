@@ -21,7 +21,7 @@
     The AI follows up on its own, a few times over the next days, on the same channel and outside late-night hours in the lead's local time. The follow-ups stop as soon as the lead replies on any channel or you take over. If the lead stays quiet, the conversation is closed as "no response" so your inbox stays clean.
 
 ??? question "Where does the AI talk to leads?"
-    On the messaging channels you connect — WhatsApp, Telegram, Email and SMS — plus each lead's personal web chat link. Every conversation, on every channel, shows up in one inbox.
+    On the messaging channels you connect — Email, WhatsApp, SMS, Telegram, Messenger, Instagram, Viber, LINE and Slack — plus each lead's personal web chat link. Every conversation, on every channel, shows up in one inbox.
 
 ??? question "Does the AI say it's an AI?"
     No — it doesn't describe itself as an AI or explain how it works. It writes as your business.
