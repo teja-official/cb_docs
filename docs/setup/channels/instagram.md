@@ -44,6 +44,7 @@ If messages stop arriving or replies fail with a permission error, open the chan
 ## Good to know
 
 - Each Instagram account can be connected to one workspace.
+- **Greeting emails link here** with an `ig.me` link that matches the lead who taps it ([Links in greeting emails](index.md#links-in-greeting-emails)). Instagram doesn't open these links on Instagram Web — only in the app.
 - Photos, reels, voice notes and story mentions show as *[Photo]*, *[Shared a reel]*, *[Mentioned you in their story]*…
 - Every message is stored before it is answered and retried if answering fails — nothing is dropped silently.
 

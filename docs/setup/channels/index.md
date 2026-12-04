@@ -113,4 +113,19 @@ Use the search box to find a channel by name or type.
 
 For Messenger, Instagram, Viber, LINE and Slack, every incoming message is checked against the platform's signature and **stored before it is answered**. If answering fails — the AI provider is down, a database hiccup — it is retried automatically (after 30 seconds, 2, 10 and 30 minutes, then 2 hours). If it still fails, the workspace owner gets an alert and the message is kept so support can process it again. A platform re-sending the same message never produces a second reply.
 
-Replies that fail to send are retried when the failure is temporary (network, rate limit, platform outage), and the owner is alerted when a reply can't be delivered.
+Replies that fail to send are retried when the failure is temporary (network, rate limit, platform outage). The retry happens in the background — after 30 seconds, 2 and 10 minutes — so a reply waiting to be retried never holds up the lead's next message or anyone else's. Meanwhile the message shows as *pending* in the conversation. If the last try fails, it turns *failed* and the owner gets an alert.
+
+## Links in greeting emails
+
+When a campaign's first message goes out by **email**, it includes one-tap links to the chat apps that campaign uses, next to the lead's [web chat link](../../engage/web-chat.md). Each link carries a short code for that lead, so when they tap it and write, the chat is added to **their** lead and conversation — not a new, unknown contact.
+
+| Channel | Link | Shown when |
+|---|---|---|
+| WhatsApp | `wa.me/<number>` with a pre-filled message | the number is set on the channel |
+| Telegram | `t.me/<bot>?start=…` | the bot username is set |
+| Messenger | `m.me/<page>?ref=…` | always (from the connected Page) |
+| Instagram | `ig.me/m/<username>?ref=…` | always (from the connected account) |
+| Viber | a link that opens your bot in Viber | the webhook was connected at least once |
+| LINE | `line.me/R/oaMessage/<basic ID>` with a pre-filled message | the webhook was connected at least once |
+
+SMS greetings carry only the web chat link (texts stay short), and WhatsApp greetings carry none. **Slack** never gets a link: a lead can't message a bot that lives in your company's Slack workspace.

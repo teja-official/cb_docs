@@ -52,8 +52,9 @@ Facebook connections stop working when the person who connected changes their pa
 
 ## Good to know
 
-- **Nothing is lost.** Every message Meta delivers is stored before it is answered. If answering fails (for example the AI provider is down), it is retried for about 3 hours and then you get an alert.
+- **Nothing is lost.** Every message Meta delivers is stored before it is answered. If answering fails (for example the AI provider is down), it is retried for about 3 hours and then you get an alert. A reply Meta couldn't take is re-sent in the background, without holding up other messages.
 - Photos, videos, voice notes and stickers show in the conversation as *[Photo]*, *[Voice message]* and so on, so you know the lead sent something.
+- **Greeting emails link here.** Campaigns that use this channel add an `m.me` link to their first email; a lead who taps it is matched to their lead record. See [Links in greeting emails](index.md#links-in-greeting-emails).
 - Turn off other auto-replies for this Page (Meta Business Suite › Inbox › Automations) so leads don't get two answers.
 
 [Official docs: Messenger Platform policy](https://developers.facebook.com/docs/messenger-platform/policy/policy-overview){ .md-button }
