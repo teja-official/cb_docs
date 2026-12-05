@@ -23,7 +23,7 @@ Inviting new members and creating custom roles also need an active plan.
 1. Go to **Account → Billing → Subscription** (or click **Choose a plan** on the notice).
 2. Pick a plan and a billing cycle (monthly or yearly).
 3. On checkout, check your details. A **welcome offer** is pre-applied if you're eligible — you can remove it and enter a different coupon instead. Only **one coupon** can be used per order.
-4. Click pay and complete the payment in the secure **Razorpay** window.
+4. Click pay and complete the payment. Outside India you pay in US dollars on **Stripe**'s secure page (cards, Apple Pay, Google Pay), which brings you back when done. In India you pay in rupees in the **Razorpay** window (UPI, cards, net banking, wallets). Checkout picks the currency from your location and billing country — you can switch it.
 5. You're taken to the payment-success page and the whole app unlocks.
 
 </div>
