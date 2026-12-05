@@ -8,10 +8,10 @@ A **channel** is a messaging platform leads can reach you on — and the AI uses
 
 | Channel | Provider | Can message new leads first? | Receives replies |
 |---|---|---|---|
-| [**WhatsApp**](whatsapp.md) | Meta WhatsApp Cloud API | Yes, with an approved [message template](message-templates.md) | Yes (webhook, connected automatically) |
+| [**WhatsApp**](whatsapp.md) | Meta Cloud API, 360dialog or Twilio ([compare](choosing-a-provider.md)) | Yes, with an approved [message template](message-templates.md) | Yes (webhook connected automatically with Meta and 360dialog; pasted into Twilio) |
 | [**Telegram**](telegram.md) | Telegram bot (BotFather) | No — the lead must message your bot first | Yes (webhook, registered automatically) |
 | [**Email**](email.md) | Any SMTP / IMAP mailbox | Yes | Yes, if you add IMAP |
-| [**SMS**](sms.md) | Twilio | Yes (optional template) | Yes (webhook you paste into Twilio) |
+| [**SMS**](sms.md) | Twilio, Plivo or Telnyx ([compare](choosing-a-provider.md)) | Yes (optional template with Twilio) | Yes (webhook you paste into the provider) |
 | [**Messenger**](messenger.md) | Facebook Page (Continue with Facebook) | No — reply channel, 24-hour window | Yes (connected automatically) |
 | [**Instagram**](instagram.md) | Instagram professional account (Continue with Facebook) | No — reply channel, 24-hour window | Yes (connected automatically) |
 | [**Viber**](viber.md) | Viber bot | No — reply channel | Yes (webhook, registered automatically) |
@@ -83,9 +83,9 @@ Use the search box to find a channel by name or type.
 
     SMTP for sending, IMAP for automatic replies.
 
--   :lucide-phone:{ .lg } **[SMS (Twilio)](sms.md)**
+-   :lucide-phone:{ .lg } **[SMS](sms.md)**
 
-    Account SID, Auth Token, number and webhook.
+    Twilio, Plivo or Telnyx: your account details, a number and the webhook.
 
 -   :lucide-message-circle:{ .lg } **[Messenger](messenger.md)**
 

@@ -24,8 +24,8 @@ Start with the section that matches what you see. Most problems come down to som
 
 ??? question "SMS"
     - The channel is active.
-    - In Twilio, the number's **A message comes in** webhook is the exact URL from [[ app.name ]], method **HTTP POST**.
-    - Twilio **Monitor → Logs → Errors** shows what went wrong.
+    - The webhook in your provider is the exact URL from [[ app.name ]], method **POST** (Twilio: the number's **A message comes in**; Plivo: the application's **Message URL**; Telnyx: the messaging profile's **Webhook URL**).
+    - The provider's logs show what went wrong (Twilio **Monitor → Logs → Errors**, Plivo **Messaging → Logs**, Telnyx **Message Detail Records**).
 
     [SMS guide](../setup/channels/sms.md#troubleshooting)
 
@@ -113,7 +113,7 @@ Start with the section that matches what you see. Most problems come down to som
 ??? question "Agents don't get alerts"
     - The agent is **Available for handoffs** and below **Max concurrent chats**.
     - Telegram: the agent tapped **Start** in your workspace's bot, and the Chat ID is the number from @userinfobot (not a @username).
-    - SMS on a Twilio trial: the agent's number is a **Verified Caller ID**.
+    - SMS on a trial account: the agent's number is verified with your provider (Twilio **Verified Caller IDs**, Plivo **Sandbox Numbers**).
     - Email: check spam, and add your sending address to contacts.
     - The workspace channel used for alerts is active.
 

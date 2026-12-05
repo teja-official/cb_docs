@@ -9,16 +9,16 @@ You add templates inside the channel: **Channels → Add Channel / Edit Channel*
 ### When you need one
 
 - Leads who **message you first** can be answered with normal messages for 24 hours after their last message — no template needed.
-- To **message a lead first** (leads from Meta or Google ads), or after that 24-hour window, Meta requires an **approved template**.
+- To **message a lead first** (leads from Meta or Google ads), or after that 24-hour window, Meta requires an **approved template** — whichever [provider](choosing-a-provider.md) carries your number.
 - WhatsApp can only be chosen as a campaign's **first-message channel** once a greeting template is saved.
 
-### Add a greeting template
+### Add a greeting template (Meta Cloud API or 360dialog)
 
 <div class="steps" markdown>
 
 1. Create the template in [WhatsApp Manager → Message templates](https://business.facebook.com/wa/manage/message-templates/) and wait until its status is **Approved**. See [Meta app for WhatsApp → Create a message template](../../third-party/meta-whatsapp-cloud-api.md#create-a-message-template).
 2. In the WhatsApp channel, enter the template's name (e.g. `welcome_message`) in **WhatsApp Template ID**.
-3. Click **Fetch from Meta** (needs the WhatsApp Business Account ID). We read the template's **language** and **variables** for you.
+3. Click **Fetch from Meta** (needs the WhatsApp Business Account ID) or, with 360dialog, **Fetch from 360dialog** (uses the API Key). We read the template's **language** and **variables** for you.
 4. For each variable — `{{1}}`, `{{2}}` or a named one like `{{name}}` — choose what to send:
     - **Lead's full name**
     - **Lead's first name**
@@ -30,13 +30,28 @@ You add templates inside the channel: **Channels → Add Channel / Edit Channel*
 
 </div>
 
-On save we check the template with Meta: it must exist, be **Approved**, match the language, and every variable must have a value. Without a Business Account ID we can't check it, so enter the language code (e.g. `en_US`) yourself.
+On save we check the template with Meta (or 360dialog): it must exist, be **Approved**, match the language, and every variable must have a value. With Meta Cloud API but no Business Account ID we can't check it, so enter the language code (e.g. `en_US`) yourself.
+
+### Add a greeting template (Twilio)
+
+With Twilio, a WhatsApp template is a **Content Template** approved for WhatsApp, and you enter its **Content SID** instead of a name. There's no language to pick: it's part of the template.
+
+<div class="steps" markdown>
+
+1. In Twilio go to **Messaging → Content Template Builder → Create new**, write the message with `{{1}}`, `{{2}}` (or named variables), and submit it for **WhatsApp approval**.
+2. Copy the **Content SID** (starts with `HX`) into **WhatsApp Template (Content SID)**.
+3. Click **Fetch from Twilio**. We read the template's text, variables and WhatsApp approval.
+4. Choose what to send for each variable, then save the channel.
+
+</div>
+
+On save we check with Twilio that the template exists in your account, is approved for WhatsApp, and that every variable has a value. A template name (like `welcome_message`) isn't accepted here — use the Content SID.
 
 ### Follow-up template
 
 Leads who don't reply to the greeting get a few [automatic follow-ups](../../nurture-campaigns/follow-ups.md#no-reply-follow-ups). WhatsApp still only allows approved templates until the lead replies, so the follow-ups need a template too. Under **Follow-ups to leads who don't reply**, either:
 
-- add a separate **Follow-up Template ID** the same way (recommended), or
+- add a separate **Follow-up Template ID** (with Twilio: **Follow-up Template (Content SID)**) the same way (recommended), or
 - tick **Reuse this greeting template for follow-ups** — each follow-up resends the greeting, so the lead sees the same text again.
 
 With neither, WhatsApp follow-ups are skipped.
@@ -51,6 +66,8 @@ With neither, WhatsApp follow-ups are skipped.
 ## SMS templates
 
 Some countries and carriers only deliver business texts that match a registered template (for example DLT in India). Without a template, the first SMS to each new lead is written by the AI.
+
+SMS templates work with **Twilio** SMS channels. Plivo and Telnyx channels always send AI-written texts.
 
 <div class="steps" markdown>
 

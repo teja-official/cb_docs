@@ -14,7 +14,7 @@ Everything a nurture campaign needs before it can talk to leads lives under **Se
 
     ---
 
-    Email, WhatsApp and SMS (Twilio) to reach new leads, plus Telegram, Messenger, Instagram, Viber, LINE and Slack to answer leads who message you — where conversations happen.
+    Email, WhatsApp and SMS (Twilio, Plivo or Telnyx) to reach new leads, plus Telegram, Messenger, Instagram, Viber, LINE and Slack to answer leads who message you — where conversations happen.
 
 -   <span class="tj-icon">:lucide-users:</span> **[Human agents](human-agents.md)**
 

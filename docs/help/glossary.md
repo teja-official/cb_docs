@@ -52,7 +52,7 @@ Lead status
 :   Where a lead is in the funnel for one product: New, Contacted, Engaged, Qualified, Converted, Not interested or Lost. A lead on several products has a status for each. Most changes are automatic; only a person marks Converted. [Lead statuses](../engage/lead-statuses.md)
 
 Message template
-:   A pre-approved message format (WhatsApp, Twilio) required to message someone first. [Message templates](../setup/channels/message-templates.md)
+:   A pre-approved message format (WhatsApp; SMS with Twilio) required to message someone first. [Message templates](../setup/channels/message-templates.md)
 
 No-reply follow-up
 :   An automatic follow-up sent when a lead doesn't reply to the greeting.
@@ -85,7 +85,7 @@ Web chat link
 :   Each lead's personal browser chat page, sent by email and SMS. [Lead web chat](../engage/web-chat.md)
 
 Webhook
-:   A URL a platform (Meta, Twilio, Google Ads) calls to deliver messages or leads to [[ app.name ]].
+:   A URL a platform (Meta, Twilio, Plivo, Telnyx, Google Ads) calls to deliver messages or leads to [[ app.name ]].
 
 Workspace
 :   Your team's space. All data and billing belong to a workspace. [Team & roles](../workspace/team-and-roles.md)

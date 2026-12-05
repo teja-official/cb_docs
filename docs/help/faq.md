@@ -61,7 +61,7 @@
     Upgrade any time from Billing. The unused part of what you already paid is credited toward the new plan.
 
 ??? question "Do I pay for AI usage separately?"
-    Yes — you use your own AI provider key, so tokens are billed by your provider. WhatsApp and Twilio messages are also billed by Meta and Twilio.
+    Yes — you use your own AI provider key, so tokens are billed by your provider. WhatsApp and SMS messages are also billed by Meta and by your messaging provider (for example Twilio, Plivo, Telnyx or 360dialog).
 
 ??? question "Is my data safe?"
     API keys, tokens and passwords are encrypted before they're stored and are never shown again. Each workspace's data is kept separate.

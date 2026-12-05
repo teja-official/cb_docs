@@ -16,7 +16,7 @@ New leads from ads and lead forms haven't written to you yet. This is the channe
 |---|---|
 | **WhatsApp** | A saved, approved [greeting template](../setup/channels/message-templates.md#whatsapp-templates) |
 | **Email** | Mail server (SMTP) details |
-| **SMS** | Valid Twilio details |
+| **SMS** | Valid details for its provider (Twilio, Plivo or Telnyx) |
 
 If none of your selected channels qualifies, the card says so. Leads who message you first are still answered.
 

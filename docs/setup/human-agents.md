@@ -23,7 +23,7 @@
 
 ## Notification channels
 
-Handoff alerts are sent through **your workspace's own connected channel** — its Telegram bot, Twilio number or SMTP mailbox — so that channel must be set up and active.
+Handoff alerts are sent through **your workspace's own connected channel** — its Telegram bot, SMS number or SMTP mailbox — so that channel must be set up and active.
 
 ### Telegram Chat ID
 
@@ -48,7 +48,7 @@ Alerts come from your workspace's connected email account (SMTP), so this can be
 
 ### SMS
 
-Alerts are sent as texts from your workspace's Twilio number. Enter the number with `+` and the country code, e.g. `+15551234567`. On a Twilio **trial** account, first add it under **Verified Caller IDs** in the Twilio console. Each alert is billed by Twilio; landlines and some virtual numbers can't receive SMS.
+Alerts are sent as texts from your workspace's [SMS channel](channels/sms.md), through its provider (Twilio, Plivo or Telnyx). Enter the number with `+` and the country code, e.g. `+15551234567`. On a **trial** account, first verify the agent's number with your provider (Twilio: **Verified Caller IDs**; Plivo: **Sandbox Numbers**). Each alert is billed by your provider; landlines and some virtual numbers can't receive SMS.
 
 ### WhatsApp (existing agents only)
 

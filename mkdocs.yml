@@ -88,13 +88,14 @@ nav:
           - WhatsApp: setup/channels/whatsapp.md
           - Telegram: setup/channels/telegram.md
           - Email: setup/channels/email.md
-          - SMS (Twilio): setup/channels/sms.md
+          - SMS: setup/channels/sms.md
           - Messenger: setup/channels/messenger.md
           - Instagram: setup/channels/instagram.md
           - Viber: setup/channels/viber.md
           - LINE: setup/channels/line.md
           - Slack: setup/channels/slack.md
           - Message templates: setup/channels/message-templates.md
+          - Choosing a provider: setup/channels/choosing-a-provider.md
       - Human agents: setup/human-agents.md
       - Lead sources:
           - setup/lead-sources/index.md
@@ -136,8 +137,11 @@ nav:
   - Third-party setup:
       - third-party/index.md
       - Meta app for WhatsApp: third-party/meta-whatsapp-cloud-api.md
+      - 360dialog: third-party/360dialog.md
       - Telegram BotFather: third-party/telegram-botfather.md
       - Twilio: third-party/twilio.md
+      - Plivo: third-party/plivo.md
+      - Telnyx: third-party/telnyx.md
       - US texting registration (10DLC): third-party/us-texting-10dlc.md
       - Email providers (SMTP/IMAP): third-party/email-providers.md
       - AI provider API keys: third-party/ai-provider-keys.md

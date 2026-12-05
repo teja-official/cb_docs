@@ -8,6 +8,7 @@ To connect WhatsApp you need a Meta developer app with the **WhatsApp** product,
 
 - [ ] **Phone Number ID**
 - [ ] **WhatsApp Business Account ID** (WABA ID)
+- [ ] **App Secret**
 - [ ] **Access Token** (System User, permanent)
 - [ ] *(Optional)* **Display Phone Number**
 - [ ] *(For messaging new leads)* an **approved message template** name
@@ -30,8 +31,12 @@ To connect WhatsApp you need a Meta developer app with the **WhatsApp** product,
 1. Open **WhatsApp → API Setup**.
 2. Under **From**, copy the **Phone Number ID**. The number shown next to it is your **Display Phone Number**.
 3. On the same page, copy the **WhatsApp Business Account ID**.
+4. Open **App settings → Basic**, click **Show** next to **App secret** and copy it. [[ app.name ]] uses it to check that incoming messages really come from Meta.
 
 </div>
+
+!!! warning "Keep the App Secret private"
+    Anyone with it can sign requests as your app. Paste it only into [[ app.name ]]. If it leaks, click **Reset** next to it in Meta and paste the new secret into the WhatsApp channel (**Edit Channel**) — until you do, incoming messages are refused.
 
 To use your own business number instead of Meta's test number, add it under **WhatsApp → API Setup → Add phone number** and verify it.
 

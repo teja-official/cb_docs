@@ -32,7 +32,7 @@ flowchart TD
 |---|---|
 | **Workspace** | Your team's space. Everything — campaigns, channels, leads, billing — belongs to a workspace. You own one and can be invited to others. |
 | **AI model** | The AI provider, model and API key the platform uses to write messages (OpenAI, Google Gemini, Anthropic Claude, OpenRouter and more). You bring your own key. |
-| **Channel** | A messaging connection the AI talks through: Email, WhatsApp, SMS (Twilio), or a reply channel — Telegram, Messenger, Instagram, Viber, LINE, Slack. |
+| **Channel** | A messaging connection the AI talks through: Email, WhatsApp, SMS, or a reply channel — Telegram, Messenger, Instagram, Viber, LINE, Slack. |
 | **Nurture campaign** (or *nurture*) | One product or offer. It holds the knowledge base, tone, channels, follow-up schedule and handoff rules. Create one campaign per product. |
 | **Knowledge base** | The facts the AI is allowed to use: product details, pricing, FAQs, policies. The AI never makes things up beyond it. |
 | **Lead** | A prospect, captured from a lead source or from an inbound message. |
@@ -53,7 +53,7 @@ More terms in the [Glossary](../help/glossary.md).
 ## What you need before you start
 
 - [ ] An **API key** from an AI provider — see [AI provider API keys](../third-party/ai-provider-keys.md).
-- [ ] Access to **at least one messaging platform**: a WhatsApp Business number (Meta), a Telegram bot, an email mailbox with SMTP, or a Twilio account.
+- [ ] Access to **at least one messaging platform**: a WhatsApp Business number (Meta, 360dialog or Twilio), a Telegram bot, an email mailbox with SMTP, or an SMS provider account (Twilio, Plivo or Telnyx).
 - [ ] *(Optional)* A **Facebook Page** with lead ads, or a **Google Ads** account with lead form assets.
 - [ ] Your **product information** — pricing, FAQs, policies — to build the knowledge base.
 

@@ -1,8 +1,11 @@
 # US texting registration (A2P 10DLC)
 
-To text leads with US phone numbers, US carriers require you to register who you are and what you send. Twilio blocks texts from unregistered US numbers, so **register before you go live** in [[ app.name ]]. This applies whether or not your business is in the US. What matters is that the leads have US numbers.
+To text leads with US phone numbers, US carriers require you to register who you are and what you send. Twilio, Plivo and Telnyx all block texts from unregistered US numbers, so **register before you go live** in [[ app.name ]]. This applies whether or not your business is in the US. What matters is that the leads have US numbers.
 
-"A2P 10DLC" means *application-to-person* texting from a *10-digit long code*, an ordinary local number like `+1 415 555 0123`. Registration is done in your Twilio account, not in [[ app.name ]].
+"A2P 10DLC" means *application-to-person* texting from a *10-digit long code*, an ordinary local number like `+1 415 555 0123`. Registration is done in your SMS provider's account, not in [[ app.name ]].
+
+!!! note "Plivo or Telnyx?"
+    The steps below use the Twilio console. The registration itself (brand, campaign, sample messages, opt-in wording) is the same with every provider: Plivo and Telnyx each have a **10DLC** section in their console for brands and campaigns (see [Plivo](plivo.md) and [Telnyx](telnyx.md)). Once the campaign is approved, assign your number to it there.
 
 !!! info "Which number type should I use?"
     | Number | Registration | Good for |
@@ -63,7 +66,7 @@ The campaign describes the texts [[ app.name ]] sends for you. Write it about **
 
 > Users enter their phone number in our Facebook / Instagram lead form or our Google Ads lead form and tick a checkbox agreeing to: "By submitting, you agree to receive text messages from Acme Solar about your request at the number provided. Msg & data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help." Consent is not a condition of purchase.
 
-**Opt-out, opt-in and help keywords**: keep Twilio's defaults (**STOP**, **START**, **HELP**). [[ app.name ]] handles them for you (see [What [[ app.name ]] does for you](#what-the-app-does)).
+**Opt-out, opt-in and help keywords**: keep the provider's defaults (**STOP**, **START**, **HELP**). [[ app.name ]] handles them for you (see [What [[ app.name ]] does for you](#what-the-app-does)).
 
 **Message content**: tick **Embedded links**, because texts from [[ app.name ]] can include the lead's [web chat link](../engage/web-chat.md).
 
@@ -91,11 +94,11 @@ Keep the wording identical to what you wrote in the campaign's consent descripti
 
 ## What [[ app.name ]] does for you { #what-the-app-does }
 
-- **STOP**: a lead who replies STOP (or UNSUBSCRIBE, CANCEL, END, QUIT, STOPALL, REVOKE, OPT OUT) is never texted again from your workspace. Their automatic follow-ups by text stop and the text conversation closes. Twilio sends the confirmation reply. The lead keeps their status, so you can still find them and follow up by email. See [Leads → Opt-outs](../engage/leads.md#opt-outs).
+- **STOP**: a lead who replies STOP (or UNSUBSCRIBE, CANCEL, END, QUIT, STOPALL, REVOKE, OPT OUT) is never texted again from your workspace. Their automatic follow-ups by text stop and the text conversation closes. Your provider sends the confirmation reply (keep its opt-out handling switched on). The lead keeps their status, so you can still find them and follow up by email. See [Leads → Opt-outs](../engage/leads.md#opt-outs).
 - **Stop, in their own words**: *"please stop texting me"* counts as an opt-out too. The AI sends one short goodbye, then the number is blocked the same way.
 - **START**: a lead who opted out can reply START to receive texts again.
-- **HELP**: answered by Twilio's default help reply.
-- **Earlier opt-outs**: if Twilio refuses a number because it opted out before, [[ app.name ]] records it and stops trying.
+- **HELP**: answered by your provider's default help reply.
+- **Earlier opt-outs**: if Twilio or Telnyx refuses a number because it opted out before, [[ app.name ]] records it and stops trying.
 - **Quiet hours**: automatic follow-ups wait until morning in the lead's own timezone ([Workspace settings](../workspace/workspace-settings.md#quiet-hours)).
 
 !!! tip "Put STOP wording in your first message"
