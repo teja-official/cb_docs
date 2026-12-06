@@ -59,7 +59,7 @@ Quiet hours, the default "call me later" delay, when idle conversations close, a
 ## 7. Test end to end
 
 - [ ] Send a message to your channel from your own phone or email — it should show up in **Conversations** and get an AI reply within seconds.
-- [ ] Submit a test lead (for Meta, use the [Lead Ads Testing Tool](../setup/lead-sources/meta-ads.md#test-the-connection)) — it should appear in **Leads** and receive its first message.
+- [ ] Meta: submit a test lead with the [Lead Ads Testing Tool](../setup/lead-sources/meta-ads.md#test-the-connection) — it should appear in **Leads** and receive its first message. Google Ads: **Send test data** turns the setup page green but doesn't create a lead; your first real form submission is the first lead.
 - [ ] Ask for "a person" in the chat — the conversation should be handed to an agent, who gets an alert.
 
 All good? You're live. :rocket:

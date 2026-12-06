@@ -4,7 +4,7 @@ SMS and WhatsApp messages travel through a **provider**: a company you have an a
 
 <span class="tj-path">Setup › **Channels** › **Add Channel** › **SMS** or **WhatsApp** › **Provider**</span>
 
-Every provider gets the same features in [[ app.name ]]: AI conversations, follow-ups, handoffs, STOP handling and duplicate protection. What differs is pricing, coverage, templates and how the webhook is set up.
+Every provider gets the same features in [[ app.name ]]: AI conversations, follow-ups, handoffs and STOP handling. What differs is pricing, coverage, templates and how the webhook is set up.
 
 ## WhatsApp
 
@@ -13,7 +13,6 @@ Every provider gets the same features in [[ app.name ]]: AI conversations, follo
 | **Who it suits** | Teams happy to set up a Meta developer app | Teams who want the simplest setup | Teams already on Twilio |
 | **What you enter** | Access Token, Phone Number ID, App Secret (+ Business Account ID) | API Key | Account SID, Auth Token, WhatsApp number |
 | **Webhook** | Connected for you (with the Business Account ID); 2 manual steps in Meta | Connected for you | You paste it into Twilio |
-| **How we check incoming messages** | Meta's signature (App Secret) | A secret header we register with 360dialog | Twilio's signature (Auth Token) |
 | **Templates** | Template name + language, **Fetch from Meta** | Template name + language, **Fetch from 360dialog** | Content SID (`HX…`), **Fetch from Twilio** |
 | **Product menus** | Tappable buttons and lists | Tappable buttons and lists | Numbered text list |
 | **"Typing…" indicator** | Yes | Yes | No |
@@ -27,7 +26,6 @@ Every provider gets the same features in [[ app.name ]]: AI conversations, follo
 | **Who it suits** | Most teams; widest country coverage | US / Canada texting at lower prices | Teams who want low prices and their own carrier network |
 | **What you enter** | Account SID, Auth Token, number | Auth ID, Auth Token, number | API Key, number, Public Key |
 | **Webhook** | You paste it into the number's settings | You paste it into a Plivo application | You paste it into a messaging profile |
-| **How we check incoming texts** | Twilio's signature (Auth Token) | Plivo's signature (Auth Token) | Telnyx's signature (Public Key) |
 | **First message to new leads** | AI-written, or a Content Template | AI-written | AI-written |
 | **STOP / START** | Handled | Handled | Handled |
 | **Setup guide** | [SMS](sms.md) · [Twilio](../../third-party/twilio.md) | [SMS → Plivo](sms.md#plivo) · [Plivo](../../third-party/plivo.md) | [SMS → Telnyx](sms.md#telnyx) · [Telnyx](../../third-party/telnyx.md) |

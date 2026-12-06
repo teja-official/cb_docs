@@ -73,9 +73,6 @@ Leave Twilio's **Status callback URL** empty — only the "A message comes in" w
 
 </div>
 
-!!! info "Why the Public Key?"
-    Telnyx signs every text it forwards with its private key. [[ app.name ]] checks the signature with your account's **Public Key** and refuses anything that doesn't match — or that is more than 5 minutes old — so nobody can send fake "lead messages" to your webhook URL.
-
 ## Test it
 
 Send a text to your number from your own phone. It should appear in **Conversations** within a few seconds.
@@ -92,8 +89,7 @@ With **Twilio** you can use a Content Template for the first message: see [Messa
 - **Registration rules**: some countries require registration before texts are delivered. For US numbers, see [US texting registration (10DLC)](../../third-party/us-texting-10dlc.md). India needs DLT. Check your provider's regulatory guidance for other countries.
 - **STOP replies**: a lead who replies STOP is never texted again until they reply START. Their text follow-ups stop, and their status is kept. STOP is recorded even while the channel is off. See [Leads → Opt-outs](../../engage/leads.md#opt-outs).
 - **Picture messages** (MMS) without text arrive as a note such as *[Photo]*.
-- **No double replies**: if the provider sends the same text twice (they retry when our answer is slow), the lead gets one reply.
-- **Signed requests only**: every incoming text must carry the provider's signature (Twilio and Plivo: made with the **Auth Token**; Telnyx: checked with the **Public Key**). If you change the token or key at the provider, update it here too.
+- **Changed your Auth Token or Public Key at the provider?** Update it in the channel too, or incoming texts stop arriving.
 - **Switching provider** keeps the channel's conversations: see [Choosing a provider → Switching](choosing-a-provider.md#switching-a-channel-to-another-provider).
 - Every message (including agent alerts) is billed by your provider.
 - SMS to leads include their personal [web chat link](../../engage/web-chat.md).
@@ -101,10 +97,10 @@ With **Twilio** you can use a Content Template for the first message: see [Messa
 ## Troubleshooting
 
 ??? question "Texts never show up in Conversations"
-    Check that the channel is **active**, the URL was pasted exactly as copied, and the method is **POST**. A **403** in the provider's logs means the signature check failed:
+    Check that the channel is **active**, the URL was pasted exactly as copied, and the method is **POST**. A **403** in the provider's logs means the channel's details don't match your provider account:
 
     - **Twilio / Plivo**: the **Auth Token** saved in the channel doesn't match your account's current one, or the URL in the provider differs from the one shown here.
-    - **Telnyx**: the **Public Key** is from another account, or your server's clock is more than 5 minutes off.
+    - **Telnyx**: the **Public Key** is from another Telnyx account.
 
     Logs: Twilio **Monitor → Logs → Errors**; Plivo **Messaging → Logs**; Telnyx **Messaging → Message Detail Records** and the messaging profile's webhook log.
 

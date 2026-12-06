@@ -109,11 +109,9 @@ Use the search box to find a channel by name or type.
 
 </div>
 
-## No message is lost
+## When a reply can't be sent
 
-For Messenger, Instagram, Viber, LINE and Slack, every incoming message is checked against the platform's signature and **stored before it is answered**. If answering fails — the AI provider is down, a database hiccup — it is retried automatically (after 30 seconds, 2, 10 and 30 minutes, then 2 hours). If it still fails, the workspace owner gets an alert and the message is kept so support can process it again. A platform re-sending the same message never produces a second reply.
-
-Replies that fail to send are retried when the failure is temporary (network, rate limit, platform outage). The retry happens in the background — after 30 seconds, 2 and 10 minutes — so a reply waiting to be retried never holds up the lead's next message or anyone else's. Meanwhile the message shows as *pending* in the conversation. If the last try fails, it turns *failed* and the owner gets an alert.
+A reply that can't go out right away, because the platform is down or busy, shows as *pending* in the conversation and goes out by itself shortly after. If it still can't be sent, it turns *failed* and the workspace owner gets an alert. The owner is also alerted when a lead's message couldn't be answered.
 
 ## Links in greeting emails
 

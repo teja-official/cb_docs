@@ -36,8 +36,8 @@ You need a Meta developer app with the WhatsApp product and a permanent access t
 
 </div>
 
-!!! info "Why the App Secret?"
-    Meta signs every message it forwards to us with your app's App Secret. [[ app.name ]] checks that signature and refuses anything that doesn't match, so nobody can send fake "lead messages" to your webhook URL. The App Secret is also checked when you save: if it belongs to a different app, saving fails and says so.
+!!! info "App Secret"
+    Use the App Secret of the same Meta app as the access token. Saving checks this and says so if it belongs to another app. If you reset the secret in Meta later, paste the new one in **Edit Channel**, or incoming messages stop arriving.
 
 The next screen shows **Webhook connected in Meta** once we've subscribed your app to the WhatsApp Business Account and pointed this number's webhook at us. If it fails, it says why and has a **Try again** button. If it says *Still connecting*, open the channel again in a minute.
 
@@ -120,7 +120,7 @@ Good to know with Twilio:
 
 - Twilio has no reply buttons outside templates, so product menus are sent as a **numbered list**; the lead answers with the number.
 - There is no "typing…" indicator.
-- Incoming messages must carry Twilio's signature, made with the **Auth Token**. After you change the token in Twilio, update it here too.
+- After you change the **Auth Token** in Twilio, update it here too, or incoming messages stop arriving.
 
 ## Message templates
 
@@ -137,15 +137,15 @@ Full instructions — creating the template in WhatsApp Manager, **Fetch from Me
 
 ??? question "Not receiving messages? (360dialog or Twilio)"
     - Check the channel is **active**.
-    - **360dialog**: open **Edit Channel** and check the webhook status; click **Try again** if it failed. Our server must be reachable over HTTPS on a normal domain (360dialog refuses URLs with a port or an underscore).
+    - **360dialog**: open **Edit Channel** and check the webhook status; click **Try again** if it failed.
     - **Twilio**: check the URL in the sender's settings is exactly the one shown here, with method **POST**, and that the **Auth Token** matches your account's current one (Twilio's **Monitor → Logs → Errors** shows a 403 otherwise).
 
 ??? question "Not receiving messages? (Meta Cloud API)"
-    - Check the channel is **active** — inactive channels reject Meta's webhooks.
+    - Check the channel is **active**.
     - Open **Edit Channel** and check the webhook status. If it failed, fix the reason shown and click **Try again**.
     - Check **messages** is subscribed under **WhatsApp → Configuration → Webhook fields**.
     - Switch your Meta app to **Live** mode.
-    - Check the **App Secret**. Messages whose signature doesn't match it are refused, so after **Reset** of the App Secret in Meta, paste the new one in **Edit Channel**. It must be the secret of the app the webhook belongs to.
+    - Check the **App Secret**: after **Reset** of the App Secret in Meta, paste the new one in **Edit Channel**. It must be the secret of the app the webhook belongs to.
     - Text messages and button taps are answered. Photos, videos, voice messages, documents, stickers, locations and contact cards arrive as a note such as *[Photo]* (with the caption, if any), so you can see something was sent. Reactions are ignored.
 
 ??? question "New leads don't get a WhatsApp greeting"

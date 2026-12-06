@@ -39,7 +39,7 @@ Start with the section that matches what you see. Most problems come down to som
     - The channel is active and **Edit Channel** shows the webhook as connected. Click **Try again** if it failed.
     - LINE: **Use webhook** is switched on in the LINE Developers Console, and auto-response messages are off.
     - Slack: the Request URL shows **Verified** in *Event Subscriptions*, and `message.im` is subscribed. Only direct messages to the app are answered.
-    - A message that couldn't be handled after several retries sends the owner an alert; it's kept, so support can process it again once the cause is fixed.
+    - Got an alert that a lead's message couldn't be handled? Fix the cause it names, then [contact support](../account/support.md) to have that message processed again.
 
     [Viber](../setup/channels/viber.md) · [LINE](../setup/channels/line.md) · [Slack](../setup/channels/slack.md)
 

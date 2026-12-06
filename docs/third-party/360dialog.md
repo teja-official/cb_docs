@@ -31,7 +31,7 @@ If the Hub says **Managed by partner**, your number was set up by another 360dia
 
 ## 3. Webhook
 
-Nothing to do: when you save the channel, [[ app.name ]] sets the number's webhook in 360dialog for you, with a secret header that proves each message comes from 360dialog. You can see it in the Client Hub under **API Settings** afterwards — don't change it there, or incoming messages stop.
+Nothing to do: when you save the channel, [[ app.name ]] sets the number's webhook in 360dialog for you. You can see it in the Client Hub under **API Settings** afterwards — don't change it there, or incoming messages stop.
 
 ## 4. Message templates
 

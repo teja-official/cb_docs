@@ -38,7 +38,5 @@ In Slack, open your app (under *Apps*) and send it a message.
 ## Good to know
 
 - **No link in greeting emails.** Only people in your Slack workspace can message your bot, so greeting emails never link to Slack.
-- Every request is checked with your Signing Secret, and old requests are refused, so nobody can replay or fake messages.
-- Slack re-sends an event if it doesn't get an answer in 3 seconds. We store each event first and answer at once, and a re-sent event is recognised, so the lead never gets two replies.
 
 [Official docs: Slack Events API](https://api.slack.com/apis/events-api){ .md-button }

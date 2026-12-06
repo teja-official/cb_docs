@@ -35,7 +35,7 @@ Plivo sends incoming texts to the **Message URL** of an *application* that your 
 </div>
 
 !!! warning "Changed your Auth Token?"
-    Plivo signs every incoming text with your **Auth Token**, and [[ app.name ]] refuses texts whose signature doesn't match. After you rotate the token in Plivo, paste the new one into the channel in [[ app.name ]].
+    After you rotate the **Auth Token** in Plivo, paste the new one into the channel in [[ app.name ]], or incoming texts stop arriving.
 
 ## Compliance and limits
 

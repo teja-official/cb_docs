@@ -51,8 +51,8 @@ Step-by-step instructions for each provider are in [AI provider API keys](../thi
 
 **Azure OpenAI** and **Other (OpenAI-compatible)** send requests to an address you enter in **Endpoint URL**.
 
-- **Azure OpenAI**: paste your resource's endpoint from **Keys and Endpoint** in the Azure portal, e.g. `https://my-resource.openai.azure.com`. Any URL from the same resource works; [[ app.name ]] uses its `/openai/v1` API. Azure AI Foundry endpoints (`…services.ai.azure.com`) work too.
-- **Other (OpenAI-compatible)**: paste the provider's base URL, usually ending in `/v1`, e.g. `https://api.example.com/v1`. If you paste a full `…/chat/completions` address, the end is trimmed for you. The model list comes from the server's `/models` page; if it has none, choose **Custom...** and type the model name.
+- **Azure OpenAI**: paste your resource's endpoint from **Keys and Endpoint** in the Azure portal, e.g. `https://my-resource.openai.azure.com`. Any URL from the same resource works. Azure AI Foundry endpoints (`…services.ai.azure.com`) work too.
+- **Other (OpenAI-compatible)**: paste the provider's base URL, usually ending in `/v1`, e.g. `https://api.example.com/v1`. If you paste a full `…/chat/completions` address, the end is trimmed for you. If no model list appears, choose **Custom...** and type the model name.
 
 For your security, [[ app.name ]] only calls **public `https://` addresses**:
 

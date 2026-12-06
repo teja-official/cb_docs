@@ -39,7 +39,7 @@ After adding the channel in [[ app.name ]], copy its **Webhook URL**, then:
 Leave **Status callback URL** empty.
 
 !!! warning "Changed your Auth Token?"
-    [[ app.name ]] checks Twilio's signature on every incoming text, using the **Auth Token** saved in the channel. After you rotate the token in Twilio, paste the new one into the channel in [[ app.name ]], or incoming texts are refused.
+    After you rotate the **Auth Token** in Twilio, paste the new one into the channel in [[ app.name ]], or incoming texts stop arriving.
 
 ## 4. *(Optional)* Create a Content Template
 

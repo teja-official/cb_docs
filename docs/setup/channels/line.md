@@ -43,7 +43,6 @@ Add your account as a friend (QR code in the Messaging API tab) and send a messa
 ## Good to know
 
 - **Greeting emails link here** with a link that opens a chat with your account and a pre-filled message ([Links in greeting emails](index.md#links-in-greeting-emails)). The account's basic ID is read when the webhook connects; press **Try again** on the webhook status if the link is missing.
-- Messages are checked with LINE's signature (your channel secret).
 - Buttons the AI offers show as quick-reply chips in LINE.
 - Stickers, photos and locations show as *[Sticker]*, *[Photo]*… in the conversation.
 

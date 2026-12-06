@@ -14,7 +14,7 @@ An SMS channel can run on your own **Telnyx** account instead of Twilio. Then ad
 
 ## 2. Copy the public key
 
-Go to **Keys & Credentials → Public Key** and copy the key into **Public Key** in [[ app.name ]]. Telnyx signs every webhook with its private key, and we check the signature with this public key — so nobody else can post fake messages to your webhook URL.
+Go to **Keys & Credentials → Public Key** and copy the key into **Public Key** in [[ app.name ]].
 
 ## 3. Set up a messaging profile and number
 
@@ -30,9 +30,6 @@ Go to **Keys & Credentials → Public Key** and copy the key into **Public Key**
 ## 4. Point incoming texts at [[ app.name ]]
 
 After adding the channel in [[ app.name ]], copy its **Webhook URL**. In the messaging profile, under **Inbound**, paste it as **Webhook URL**, choose **API v2**, and save.
-
-!!! info "Webhooks must be fresh"
-    We refuse a Telnyx webhook that is more than 5 minutes old (that stops replayed requests). This only matters if your server's clock is wrong.
 
 ## Compliance and limits
 
