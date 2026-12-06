@@ -56,6 +56,8 @@ Leads who don't reply to the greeting get a few [automatic follow-ups](../../nur
 
 With neither, WhatsApp follow-ups are skipped.
 
+The follow-up template is also what goes out once the lead's 24 hours are up: a follow-up the lead asked for ("message me Friday"), and a team member's **Send follow-up template** in [Conversations](../../engage/conversations.md#replying-on-whatsapp-after-24-hours).
+
 ### Rules
 
 - A template uses **numbered** variables (`{{1}}`) **or named** variables (`{{name}}`), never both.

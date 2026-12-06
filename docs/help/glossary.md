@@ -67,7 +67,7 @@ Quiet hours
 :   The nightly window (default 9 PM–8 AM, lead's local time) when automatic follow-ups aren't sent. [Workspace settings](../workspace/workspace-settings.md#quiet-hours)
 
 Release
-:   Handing a conversation back from an agent to the AI.
+:   Handing a conversation back from an agent to the AI. To end it instead, the agent **closes** it. [Conversations](../engage/conversations.md#close-a-conversation)
 
 Requested follow-up
 :   A follow-up the lead asked for ("message me tomorrow").

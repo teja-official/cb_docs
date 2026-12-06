@@ -18,7 +18,7 @@ Every prospect — captured from a lead source or from an inbound message — is
 
 Filter by **Status** (tabs), **Source**, **Temperature** (on plans with lead scoring), **Follow-up**, **Opt-out** and **Captured** date. Search by name, email or phone, and sort by newest, oldest or name.
 
-Click a lead to open its details — name, contact details, the status on their current product, **Products** (below), status history, current product (or *Unassigned*) and **Assigned by** (how it got there: lead form, deep link, ad metadata, product name, AI identification, menu or manual), source, **Times engaged**, **Last engaged** — and all its **conversations** (nurture, channel, engage time and next follow-up for each).
+Click a lead to open its details — name, contact details, the status on their current product, **Products** (below), status history, current product (or *Unassigned*) and **Assigned by** (how it got there: *Lead form*, *Deep link*, *AI identification*, *Menu selection* — picked from the product menu, or the product's exact name typed in a message — or *Manual*), source, **Times engaged**, **Last engaged** — and all its **conversations** (nurture, channel, engage time and next follow-up for each).
 
 ## Opt-outs
 

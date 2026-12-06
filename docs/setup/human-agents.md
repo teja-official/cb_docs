@@ -63,7 +63,7 @@ Each nurture campaign picks an **agent assignment strategy** in its [AI & handof
 | **Round Robin** | Leads go to agents in a fixed rotation; everyone gets an equal share regardless of workload. | Teams with similar capacity |
 | **Least Busy** | The agent with the fewest active conversations is picked first. Balances workload as conversations open and close. | Most teams (recommended default) |
 | **Priority Based** | The highest-priority available agent (lowest number) always gets the next lead. | Routing to senior agents or specialists first |
-| **Broadcast** | All available agents are notified at once; the first to accept claims it. | Fastest response — but can cause notification fatigue on large teams |
+| **Broadcast** | All available agents are notified at once; the first to take it over in the app has it. | Fastest response — but can cause notification fatigue on large teams |
 
 Only agents who are **available** and below their **max concurrent chats** are picked.
 

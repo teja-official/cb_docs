@@ -43,7 +43,7 @@ Pick a different role next to a member to change their access. Click :lucide-tra
 | Role | Access |
 |---|---|
 | **Admin** | Everything — every permission, always. The workspace owner is an Admin. |
-| **Agent** | View leads, conversations, campaigns and dashboards; send messages; take over and release conversations. No configuration access. |
+| **Agent** | View leads, conversations, campaigns and dashboards; send messages; take over, release and close conversations. No configuration access. |
 | **Custom roles** | Whatever you choose, permission by permission. |
 
 ### Custom roles

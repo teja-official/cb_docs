@@ -129,7 +129,7 @@ WhatsApp only lets businesses send free-form messages within **24 hours of the l
 | Template | When it's used | Required? |
 |---|---|---|
 | **Greeting template** (WhatsApp Template ID) | First message to new leads (e.g. from Meta or Google Ads) | Yes, to use WhatsApp as a campaign's **first-message channel** |
-| **Follow-up template** | Automatic follow-ups to leads who didn't reply to the greeting | Yes, if those follow-ups should go out on WhatsApp — or tick **Reuse this greeting template for follow-ups** |
+| **Follow-up template** | Automatic follow-ups to leads who didn't reply to the greeting, and messages after the 24 hours: a follow-up the lead asked for, or a team member's **Send follow-up template** in [Conversations](../../engage/conversations.md#replying-on-whatsapp-after-24-hours) | Yes, if those messages should go out on WhatsApp — or tick **Reuse this greeting template for follow-ups** |
 
 Full instructions — creating the template in WhatsApp Manager, **Fetch from Meta** / **Fetch from 360dialog**, Twilio Content SIDs, filling variables, languages — are in [Message templates](message-templates.md#whatsapp-templates).
 

@@ -45,6 +45,6 @@ The **Who gets the handoff** card: when a conversation is handed off, how should
 | **Round Robin** | Leads are distributed to agents in a fixed rotation. Every agent gets an equal share regardless of current workload. Best for teams with similar capacity. |
 | **Least Busy** | The agent with the fewest active conversations is always picked first. Balances workload dynamically. **Recommended default for most teams.** |
 | **Priority Based** | Agents are ranked by the priority set on their profile. The highest-priority available agent always receives the next lead. Use it to route leads to senior agents or specialists first. |
-| **Broadcast** | All available agents are notified at once. The first to accept claims it. Fastest response, but can cause notification fatigue for large teams. |
+| **Broadcast** | All available agents are notified at once. The first to take it over in the app has it. Fastest response, but can cause notification fatigue for large teams. |
 
 [Next: Channels & follow-ups](channels-and-follow-ups.md){ .md-button .md-button--primary }

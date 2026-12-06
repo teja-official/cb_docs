@@ -10,7 +10,7 @@ Permissions are granted per **resource** across the whole workspace. Each permis
 | **Conversations** | `conversations.view` | View conversations | :lucide-check: |
 | | `conversations.send_message` | Send messages in conversations | :lucide-check: |
 | | `conversations.takeover` | Take over conversations from AI | :lucide-check: |
-| | `conversations.release` | Release conversations back to AI | :lucide-check: |
+| | `conversations.release` | Release conversations back to AI, or close them | :lucide-check: |
 | | `conversations.reassign` | Reassign conversations to another agent | |
 | **Product Nurture** | `nurtures.view` | View nurtures, follow-ups & their analytics | :lucide-check: |
 | | `nurtures.manage` | Create, edit, publish & manage nurtures and follow-ups | |

@@ -48,7 +48,7 @@ More terms in the [Glossary](../help/glossary.md).
 [[ app.name ]] has two built-in roles, and you can create [custom roles](../workspace/team-and-roles.md#custom-roles):
 
 - **Admin** (the workspace owner) — full access: billing, AI models, channels, lead sources, campaigns, team and settings.
-- **Agent** — handles conversations handed off by the AI. Can view leads, campaigns and dashboards, send messages, take over and release conversations. Can't change configuration.
+- **Agent** — handles conversations handed off by the AI. Can view leads, campaigns and dashboards, send messages, take over, release and close conversations. Can't change configuration.
 
 ## What you need before you start
 
