@@ -46,7 +46,7 @@ Once your access ends (2 days after an unpaid plan's end date, or when a cancell
 | **Always kept** | Your account, workspace, team members and roles; your setup (campaigns, products, channels, AI models, connections, knowledge); your plan, orders, payments and invoices |
 
 - The workspace owner gets an email **30 days, 7 days and 1 day** before the deletion date. Each one lists what will be deleted and what is kept.
-- While the workspace is locked, your AI agents don't answer leads and new leads from your lead sources aren't added.
+- While the workspace is locked, your AI agents don't answer leads, messages leads send in that time aren't kept, follow-ups stop (they don't start again when you renew) and new leads from your lead sources aren't added.
 - **Renew before the deletion date and nothing is deleted** — your leads and conversations stay exactly as they are.
 - Renewing after the deletion date gives you your workspace and setup back, but it starts with no leads. Deleted data can't be recovered.
 

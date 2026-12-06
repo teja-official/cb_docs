@@ -27,11 +27,11 @@ When a lead asks to be contacted later without saying when (*"text me later"*).
 
 ## Conversations
 
-AI-handled conversations close on their own when nobody writes for a while. A new message from the lead starts a fresh one, with the previous summary carried over.
+Conversations close on their own when nobody writes for a while. A new message from the lead starts a fresh one, with the previous summary carried over.
 
 | Setting | Default | Range |
 |---|---|---|
-| **Close after (hours without a message)** | 2 | 1–168. Conversations a human agent took over are never closed automatically. |
+| **Close after (hours without a message)** | 2 | 1–168. Conversations a human agent took over close too, and the agent is told. |
 
 Leads still waiting for their first reply (with no-reply follow-ups scheduled) aren't closed by this rule — they close as *No response* after the last follow-up instead.
 

@@ -31,7 +31,7 @@ The workspace owner also gets an instant **"leads ready to buy"** email the firs
 1. Open the conversation from the alert or the queue.
 2. Read the history and the lead's **AI Signals** and **Summary**.
 3. Reply. If you're not yet in control, click **Take over** first.
-4. When you're done, **Release** it back to the AI — or leave it with you. Conversations an agent took over aren't closed automatically.
+4. When you're done, **Release** it back to the AI — or leave it with you. If the lead goes quiet, the conversation closes after the auto-close time (default 2 hours, set in [Workspace settings](../workspace/workspace-settings.md#conversations)) and you're told.
 
 !!! tip "Speed matters"
     Fast response times make a big difference in conversion rates. If nobody picks up a handoff, it's flagged on the admin **Live** panel (*Pending handoffs*, *Alerts*), and the optional end-of-day **Missed activity report** lists what nobody picked up.

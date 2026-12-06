@@ -27,7 +27,7 @@ Each conversation shows its channel icon, the latest message, and a 🔥 marker 
 - The top of the thread shows where the lead came from, e.g. *New lead · Meta Lead Ads*, with the capture time.
 - A progress tracker shows **Captured → Lead replied → Handed off / With agent → Closed**.
 - Scheduled follow-ups appear inline (*Follow-up scheduled · Tue, Mar 3 · 9:00 AM*); hover to see what the lead asked for.
-- Closed conversations say why: *Closed: no reply to the greeting or follow-ups*, *Closed: the lead enquired about another product*, *Closed automatically after inactivity*, or *Conversation closed*.
+- Closed conversations say why: *Closed: no reply to the greeting or follow-ups*, *Closed: the lead enquired about another product*, *Closed: the lead opted out (STOP / unsubscribe)*, *Closed automatically after inactivity*, or *Conversation closed*.
 
 ## Take over from the AI
 
@@ -67,10 +67,11 @@ Click :lucide-users: **Reassign to another agent**, search for an agent and sele
 
 ## When conversations close
 
-- **Inactivity** — AI-handled conversations close on their own after a while without messages (default 2 hours, set in [Workspace settings](../workspace/workspace-settings.md#conversations)). A new message from the lead starts a fresh conversation, with the previous summary carried over.
+- **Inactivity** — conversations close on their own after a while without messages (default 2 hours, set in [Workspace settings](../workspace/workspace-settings.md#conversations)), including ones a human agent took over: the agent is told. A new message from the lead starts a fresh conversation, with the previous summary carried over.
 - **No response** — the lead never replied to the greeting and follow-ups.
 - **The lead finished** — the AI ends the conversation politely once the lead is done.
 - **The lead started over** — a lead who sends a bare greeting (*hi*, `/start`, *menu*) mid-conversation starts a new one.
 - **Lead moved to another product** — the lead submitted a form for a different product. Their open AI conversations close (summary kept) and the new product's greeting starts a fresh one, so two products never share a thread. See [When a lead submits another form](lead-statuses.md#when-a-lead-submits-another-form).
+- **The lead opted out** — they replied STOP to a text or used the unsubscribe link in an email. See [Opt-outs](leads.md#opt-outs).
 
-Conversations a human agent took over are **never closed automatically**, not even when the lead enquires about another product. The agent is told instead.
+A form for another product never moves a conversation a human agent took over: it stays open on its product, and the agent is told instead.
