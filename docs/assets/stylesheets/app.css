@@ -602,7 +602,7 @@ body {
 .md-footer-meta,
 .md-footer-meta.md-typeset a { color: var(--tj-muted-foreground); }
 .md-footer-meta.md-typeset a:hover { color: var(--tj-text-brand); }
-.md-social__link svg { max-height: 0.9rem; }
+
 
 /* ── Misc ──────────────────────────────────────────────────────────────── */
 .md-typeset .tabbed-labels > label { font-weight: 600; }
@@ -629,3 +629,22 @@ body {
   .md-typeset .grid.cards > ul > li,
   .md-typeset .grid > .card { transition: none; }
 }
+
+/* ── Line icons ────────────────────────────────────────────────────────────
+   The icons are outline (Lucide) SVGs. Material fills every icon with the
+   text colour, which turns them into solid blobs (search, footer links…) —
+   draw them as outlines instead. */
+.md-icon svg,
+.md-social__link svg,
+.md-search__icon svg,
+.md-source__icon svg,
+.md-nav__icon svg,
+.md-top svg,
+.md-footer__button svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.md-social__link svg { max-height: 1.1rem; }
