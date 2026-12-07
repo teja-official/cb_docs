@@ -16,8 +16,8 @@ theme:
   name: material
   custom_dir: overrides
   language: en
-  logo: assets/images/logo.svg
-  favicon: assets/images/favicon.svg
+  logo: assets/images/icon-light-64.webp
+  favicon: assets/images/favicon.ico
   font:
     text: Inter
     code: JetBrains Mono

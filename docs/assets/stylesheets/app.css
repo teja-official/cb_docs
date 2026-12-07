@@ -180,7 +180,11 @@ body {
 
 .md-header__button.md-logo { padding: 0.3rem; margin-right: 0; }
 .md-header__button.md-logo img,
-.md-header__button.md-logo svg { height: 1.5rem; width: 1.5rem; }
+.md-header__button.md-logo svg { height: 1.5rem; width: auto; display: block; }
+/* Light / dark logo — show the one for the active scheme */
+.tj-logo--dark { display: none !important; }
+[data-md-color-scheme="slate"] .tj-logo--light { display: none !important; }
+[data-md-color-scheme="slate"] .tj-logo--dark { display: block !important; }
 
 .md-header .md-icon,
 .md-header__button { color: var(--tj-muted-foreground); }
