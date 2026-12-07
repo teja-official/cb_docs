@@ -648,3 +648,8 @@ body {
   stroke-linejoin: round;
 }
 .md-social__link svg { max-height: 1.1rem; }
+
+/* Footer links are text */
+.tj-social { gap: 1.25rem; align-items: center; }
+.md-social__link.tj-social__link { width: auto; height: auto; font-size: 0.75rem; font-weight: 500; color: var(--tj-muted-foreground); }
+.md-social__link.tj-social__link:hover { color: var(--tj-text-brand); }

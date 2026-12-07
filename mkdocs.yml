@@ -168,10 +168,10 @@ extra:
   social:
     - icon: lucide/globe
       link: https://tejod.com
-      name: tejod website
+      name: Website
     - icon: lucide/mail
       link: mailto:info@tejod.com
-      name: Email support
+      name: Contact support
 
 # Fail the build (with --strict) on broken links and anchors
 validation:
