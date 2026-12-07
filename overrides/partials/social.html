@@ -1,6 +1,0 @@
-{#- tejod: footer links as text (name from extra.social), instead of icons -#}
-<div class="md-social tj-social">
-  {% for social in config.extra.social %}
-    <a href="{{ social.link }}" {% if not social.link.startswith("mailto:") %}target="_blank" {% endif %}rel="noopener" class="md-social__link tj-social__link">{{ social.name }}</a>
-  {% endfor %}
-</div>
