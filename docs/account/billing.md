@@ -26,7 +26,7 @@ Shows your current plan, **Start Date**, **Billing Cycle**, **Auto-Renew** statu
 
 ### Auto-renew
 
-Auto-renew is **off until you turn it on** — no surprise charges. Turning it on saves your card with **Stripe** (US dollars — you're sent to Stripe's page to add it, then back to Billing) or sets up a **Razorpay** mandate such as UPI AutoPay (rupees). Renewals use the provider and currency of your last payment. Turning it off cancels the saved card or mandate and stops future charges. Automatic renewals never use coupons.
+Auto-renew is **off until you turn it on** — no surprise charges. Turning it on sets up a **Razorpay** mandate such as UPI AutoPay. Renewals use the currency of your last payment. Turning it off cancels the mandate and stops future charges. Automatic renewals never use coupons.
 
 ### Cancel
 
@@ -61,7 +61,7 @@ Once your access ends (2 days after an unpaid plan's end date, or when a cancell
 2. Check **Customer Information** (name, email, phone, billing address, country).
 3. Apply a **coupon** if you have one. The welcome offer is pre-applied for eligible new customers — remove it to use a different code. **One coupon per order.**
 4. Review the total. Lines can include upgrade credit, coupon, **Referral discount (first purchase)**, referral credit and *Small balance waived*.
-5. Pay securely — with **Stripe** for US dollars (you return to the app afterwards) or **Razorpay** for Indian rupees. The currency starts from your location and billing **Country**; change it in the **Billing Cycle** card. The line under it shows which provider charges you.
+5. Pay securely with **Razorpay**. The currency starts from your location and billing **Country**; change it in the **Billing Cycle** card.
 
 </div>
 

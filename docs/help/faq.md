@@ -55,7 +55,7 @@
     No. A new workspace needs a plan before the app unlocks. Team & Workspace, your profile and billing work before you pay. [Choose a plan](../getting-started/choose-a-plan.md)
 
 ??? question "How does billing work?"
-    Pick a monthly or yearly plan and pay securely through Stripe (cards, Apple Pay, Google Pay), or through Razorpay (UPI, cards, net banking) in India. Auto-renew stays off unless you turn it on, and you can cancel anytime — you keep access until your paid period ends.
+    Pick a monthly or yearly plan and pay securely through Razorpay (UPI, cards, net banking). Auto-renew stays off unless you turn it on, and you can cancel anytime — you keep access until your paid period ends.
 
 ??? question "What if I outgrow my plan?"
     Upgrade any time from Billing. The unused part of what you already paid is credited toward the new plan.
