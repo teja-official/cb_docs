@@ -44,8 +44,8 @@ Step-by-step instructions for each provider are in [AI provider API keys](../thi
 
 </div>
 
-!!! note "Your key is safe"
-    API keys are encrypted before they're stored and are never shown again. When you edit a config, leave **API Key** blank to keep the existing key.
+!!! note "Your key stays private"
+    Once you save a config, its API key is never shown again. When you edit a config, leave **API Key** blank to keep the existing key.
 
 ## Your own endpoint
 
@@ -56,7 +56,7 @@ Step-by-step instructions for each provider are in [AI provider API keys](../thi
 
 For your security, [[ app.name ]] only calls **public `https://` addresses**:
 
-- `http://`, `localhost` and private or internal networks (`10.x`, `192.168.x`, `172.16–31.x`, cloud metadata addresses, names like `server.local`) are refused, also if a public name later points to one of them.
+- `http://`, `localhost` and private or internal network addresses (such as `10.x`, `192.168.x`, or names like `server.local`) are refused.
 - A user name or password inside the URL is refused. Put the key in **API Key**.
 - A server on your own network can't be reached, so it needs a public HTTPS address (for example through a gateway or tunnel you control).
 

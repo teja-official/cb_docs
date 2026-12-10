@@ -64,7 +64,7 @@
     Yes — you use your own AI provider key, so tokens are billed by your provider. WhatsApp and SMS messages are also billed by Meta and by your messaging provider (for example Twilio, Plivo, Telnyx or 360dialog).
 
 ??? question "Is my data safe?"
-    API keys, tokens and passwords are encrypted before they're stored and are never shown again. Each workspace's data is kept separate.
+    API keys, tokens and passwords are never shown again once you save them. Each workspace's data is kept separate: members only see the workspaces they belong to.
 
 ??? question "What happens to my data if I cancel?"
     You keep access until your paid period ends. After that the app is locked. Your account, workspace, setup and billing records are kept, but your leads and all their conversations are permanently deleted **90 days** after your access ends. We email the workspace owner 30 days, 7 days and 1 day before. Renew before the deletion date and nothing is deleted. See [Billing & plans](../account/billing.md#what-happens-to-your-data-after-your-plan-ends).

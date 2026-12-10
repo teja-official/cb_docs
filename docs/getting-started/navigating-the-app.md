@@ -25,6 +25,7 @@ What you see depends on your [role and permissions](../workspace/team-and-roles.
 | **Engage** | :lucide-scan-eye: **Nurture Campaigns** | Create and manage campaigns. [Nurture campaigns](../nurture-campaigns/index.md) |
 | | :lucide-bot-message-square: **Conversations** | The live inbox. [Conversations](../engage/conversations.md) |
 | | :lucide-book-user: **Leads** | Every lead and its status. [Leads](../engage/leads.md) |
+| | :lucide-target: **Pipeline** | Qualified leads waiting for a Converted or Lost decision, plus conversion metrics. [Lead statuses & Pipeline](../engage/lead-statuses.md#pipeline-page) |
 | **Setup** | :lucide-brain: **AI Models** | AI providers and API keys. [AI models](../setup/ai-models.md) |
 | | :lucide-radio: **Channels** | Email, WhatsApp, SMS, Telegram, Messenger, Instagram, Viber, LINE, Slack. [Channels](../setup/channels/index.md) |
 | | :lucide-users: **Human Agents** | Who receives handoffs. [Human agents](../setup/human-agents.md) |

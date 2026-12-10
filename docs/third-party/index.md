@@ -20,4 +20,4 @@
     Menu names on other platforms change from time to time. If a step doesn't match what you see, the **official docs** link at the end of each guide has the current version — or [contact support](../account/support.md).
 
 !!! danger "Keep credentials private"
-    Tokens, API keys and passwords give full access to those accounts. [[ app.name ]] encrypts them before storing and never shows them again. Never share them in a support ticket or email.
+    Tokens, API keys and passwords give full access to those accounts. [[ app.name ]] never shows them again once you save them. Never share them in a support ticket or email.
